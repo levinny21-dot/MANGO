@@ -5,10 +5,6 @@ file = "README.md"
 hash = "fb998f0fcf47f0d11ddcdb5c2ccf299e317fd0e96635ce68ad3e3b01428ae0d1"
 
 [[files]]
-file = "a"
-hash = "ef128ddcb38563cd071137eaeb25ebcfea837a8ffac3c927188f69079b3fe179"
-
-[[files]]
 file = "config/barista/Info.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -427,6 +423,10 @@ hash = "41e0976dc9b1e3c339de0741b6337ea64e79f45557b04cffe4051bbde49c993f"
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/fe00000000000001.snbt"
 hash = "63dc69c1ebe25c4d862107c51ba18a145fe1f55771d0d833c8064d7b55fdfb8c"
+
+[[files]]
+file = "config/ftbquests/quests/migrar_lang_ftbquests.py"
+hash = "b9613b24ebdea3234961160760d08fb87b75fc62c94332bba970b2af39abe8fb"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/pt_br.json"

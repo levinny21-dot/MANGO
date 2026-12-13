@@ -1,0 +1,17 @@
+{
+	quest.F400000000000010.title: "Fabricação Programável"
+	quest.F400000000000010.quest_desc: ["Construa um Crafter de nível 1 para automatizar receitas."]
+	quest.F400000000000011.title: "Transmissor de Matéria"
+	quest.F400000000000011.quest_desc: ["Monte um Matter Transmitter para preparar sua infraestrutura de transporte."]
+	quest.F400000000000012.title: "Receptor de Matéria"
+	quest.F400000000000012.quest_desc: ["Construa um Matter Receiver para completar o par de transporte."]
+	quest.F400000000000013.title: "Destino Definido"
+	quest.F400000000000013.quest_desc: ["Fabrique um Dialing Device para selecionar e conectar destinos."]
+	quest.F400000000000014.title: "Reprodução Controlada"
+	quest.F400000000000014.quest_desc: ["Construa um Spawner do RFTools Utility e conclua esta etapa."]
+	task.F400000000000110.title: "Tenha um Crafter I."
+	task.F400000000000111.title: "Tenha um Matter Transmitter."
+	task.F400000000000112.title: "Tenha um Matter Receiver."
+	task.F400000000000113.title: "Tenha um Dialing Device."
+	task.F400000000000114.title: "Tenha um Spawner."
+}

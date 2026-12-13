@@ -1,0 +1,17 @@
+{
+	quest.EC00000000000010.title: "Vapor e Bronze"
+	quest.EC00000000000010.quest_desc: ["Construa uma Bronze Boiler e prepare a base da sua primeira etapa industrial."]
+	quest.EC00000000000011.title: "Moagem de Precisão"
+	quest.EC00000000000011.quest_desc: ["Monte uma Bronze Macerator para processar materiais em pó."]
+	quest.EC00000000000012.title: "Montagem Automatizada"
+	quest.EC00000000000012.quest_desc: ["Construa um Assembler para fabricar componentes de forma automatizada."]
+	quest.EC00000000000013.title: "Calor Elétrico"
+	quest.EC00000000000013.quest_desc: ["Construa um Electric Blast Furnace e avance para processos industriais mais exigentes."]
+	quest.EC00000000000014.title: "Unidade de Processamento"
+	quest.EC00000000000014.quest_desc: ["Produza uma Processing Unit, componente avançado da cadeia industrial."]
+	task.EC00000000000110.title: "Tenha uma Bronze Boiler."
+	task.EC00000000000111.title: "Tenha uma Bronze Macerator."
+	task.EC00000000000112.title: "Tenha um Assembler."
+	task.EC00000000000113.title: "Tenha um Electric Blast Furnace."
+	task.EC00000000000114.title: "Tenha uma Processing Unit."
+}

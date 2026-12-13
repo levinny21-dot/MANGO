@@ -1,0 +1,24 @@
+{
+	quest.F500000000000010.title: "Combustível Yellorium"
+	quest.F500000000000010.quest_desc: ["Consiga um lingote de Yellorium, o combustível usado para iniciar sua jornada com reatores."]
+	quest.F500000000000011.title: "Controle do Reator"
+	quest.F500000000000011.quest_desc: ["Construa o controlador básico, o cérebro do seu primeiro reator."]
+	quest.F500000000000012.title: "Estrutura de Reação"
+	quest.F500000000000012.quest_desc: ["Reúna a carcaça, o vidro e a haste de combustível para montar o núcleo estrutural do reator."]
+	quest.F500000000000013.title: "Saída de Energia"
+	quest.F500000000000013.quest_desc: ["Instale um Power Tap ativo para extrair a energia produzida pelo reator."]
+	quest.F500000000000014.title: "Controle da Turbina"
+	quest.F500000000000014.quest_desc: ["Construa um controlador de turbina para transformar vapor em energia."]
+	quest.F500000000000015.title: "Conjunto do Rotor"
+	quest.F500000000000015.quest_desc: ["Monte o rolamento, o eixo e a pá do rotor para concluir a introdução às turbinas."]
+	task.F500000000000110.title: "Tenha um lingote de Yellorium."
+	task.F500000000000111.title: "Tenha um controlador básico de reator."
+	task.F500000000000112.title: "Tenha uma carcaça básica de reator."
+	task.F500000000000113.title: "Tenha um vidro básico de reator."
+	task.F500000000000114.title: "Tenha uma haste de combustível básica."
+	task.F500000000000115.title: "Tenha um Power Tap ativo."
+	task.F500000000000116.title: "Tenha um controlador básico de turbina."
+	task.F500000000000117.title: "Tenha um rolamento de rotor básico."
+	task.F500000000000118.title: "Tenha um eixo de rotor básico."
+	task.F500000000000119.title: "Tenha uma pá de rotor básica."
+}

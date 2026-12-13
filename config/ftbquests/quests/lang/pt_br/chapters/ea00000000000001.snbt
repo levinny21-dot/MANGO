@@ -1,0 +1,11 @@
+{
+	quest.EA00000000000010.title: "Controle da Missão"
+	quest.EA00000000000010.quest_desc: ["Construa a NASA Workbench. É nela que sua jornada espacial começa."]
+	quest.EA00000000000011.title: "Um Pequeno Passo"
+	quest.EA00000000000011.quest_desc: ["Monte um foguete de nível 1. Confira o combustível, o traje e os suprimentos antes da decolagem."]
+	quest.EA00000000000012.title: "A Lua Está Logo Ali"
+	quest.EA00000000000012.quest_desc: ["Pouse na Lua e sobreviva ao seu primeiro mundo extraterrestre."]
+	task.EA00000000000110.title: "Tenha uma NASA Workbench."
+	task.EA00000000000111.title: "Tenha um foguete de nível 1."
+	task.EA00000000000112.title: "Visite a dimensão lunar."
+}

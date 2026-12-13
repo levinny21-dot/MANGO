@@ -1,0 +1,20 @@
+{
+	quest.FE00000000000010.title: "Interface de Itens"
+	quest.FE00000000000010.quest_desc: ["Construa uma interface de itens para conectar seu sistema Integrated Dynamics a inventários externos."]
+	quest.FE00000000000011.title: "Importação Automatizada"
+	quest.FE00000000000011.quest_desc: ["Fabrique um Importer de itens para puxar recursos para sua rede."]
+	quest.FE00000000000012.title: "Exportação Automatizada"
+	quest.FE00000000000012.quest_desc: ["Construa um Exporter de itens para enviar recursos da rede aos inventários."]
+	quest.FE00000000000013.title: "Interface de Fluidos"
+	quest.FE00000000000013.quest_desc: ["Fabrique uma interface de fluidos e expanda a rede para transportar líquidos."]
+	quest.FE00000000000014.title: "Interface de Energia"
+	quest.FE00000000000014.quest_desc: ["Construa uma interface de energia para integrar o transporte energético."]
+	quest.FE00000000000015.title: "Simulação de Jogador"
+	quest.FE00000000000015.quest_desc: ["Fabrique um Player Simulator para executar interações automatizadas e concluir a introdução ao Integrated Tunnels."]
+	task.FE00000000000110.title: "Tenha uma interface de itens."
+	task.FE00000000000111.title: "Tenha um Importer de itens."
+	task.FE00000000000112.title: "Tenha um Exporter de itens."
+	task.FE00000000000113.title: "Tenha uma interface de fluidos."
+	task.FE00000000000114.title: "Tenha uma interface de energia."
+	task.FE00000000000115.title: "Tenha um Player Simulator."
+}

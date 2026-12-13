@@ -1,0 +1,31 @@
+{
+	quest.F700000000000010.title: "Detectando a Radiação"
+	quest.F700000000000010.quest_desc: ["Fabrique um Geiger Counter para medir a radiação e trabalhar com segurança."]
+	quest.F700000000000011.title: "Proteção Radiológica"
+	quest.F700000000000011.quest_desc: ["Monte o conjunto completo de proteção Hazmat antes de avançar na cadeia nuclear."]
+	quest.F700000000000012.title: "Combustível Nuclear"
+	quest.F700000000000012.quest_desc: ["Produza Yellowcake e Fissile Dust para iniciar o processamento do combustível."]
+	quest.F700000000000013.title: "Separação de Materiais"
+	quest.F700000000000013.quest_desc: ["Construa uma Gas Centrifuge e um Chemical Extractor para processar os materiais nucleares."]
+	quest.F700000000000014.title: "Reator de Fissão"
+	quest.F700000000000014.quest_desc: ["Construa o núcleo do reator de fissão e seu control rod para controlar a reação."]
+	quest.F700000000000015.title: "Controle de Contaminação"
+	quest.F700000000000015.quest_desc: ["Instale um Fallout Scrubber e um Radioactive Processor para lidar com os resíduos e a radiação."]
+	quest.F700000000000016.title: "Energia Radioisotópica"
+	quest.F700000000000016.quest_desc: ["Construa um Radioisotope Generator e uma Turbine para concluir a introdução ao Nuclear Science."]
+	task.F700000000000110.title: "Tenha um Geiger Counter."
+	task.F700000000000111.title: "Tenha um Hazmat Helmet."
+	task.F700000000000112.title: "Tenha uma Hazmat Plate."
+	task.F700000000000113.title: "Tenha uma Hazmat Leggings."
+	task.F700000000000114.title: "Tenha uma Hazmat Boots."
+	task.F700000000000115.title: "Tenha Yellowcake."
+	task.F700000000000116.title: "Tenha Fissile Dust."
+	task.F700000000000117.title: "Tenha uma Gas Centrifuge."
+	task.F700000000000118.title: "Tenha um Chemical Extractor."
+	task.F700000000000119.title: "Tenha um Fission Reactor Core."
+	task.F70000000000011A.title: "Tenha um Fission Control Rod."
+	task.F70000000000011B.title: "Tenha um Fallout Scrubber."
+	task.F70000000000011C.title: "Tenha um Radioactive Processor."
+	task.F70000000000011D.title: "Tenha um Radioisotope Generator."
+	task.F70000000000011E.title: "Tenha uma Turbine."
+}

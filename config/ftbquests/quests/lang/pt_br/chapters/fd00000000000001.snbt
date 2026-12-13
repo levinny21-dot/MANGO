@@ -1,0 +1,21 @@
+{
+	quest.FD00000000000010.title: "Gavetas Organizadas"
+	quest.FD00000000000010.quest_desc: ["Construa uma gaveta de madeira para começar seu sistema de armazenamento compacto."]
+	quest.FD00000000000011.title: "Compactação de Recursos"
+	quest.FD00000000000011.quest_desc: ["Monte uma gaveta compactadora de três níveis para agrupar materiais automaticamente."]
+	quest.FD00000000000012.title: "Chave de Controle"
+	quest.FD00000000000012.quest_desc: ["Fabrique uma Drawer Key para travar e configurar suas gavetas."]
+	quest.FD00000000000013.title: "Expansão de Capacidade"
+	quest.FD00000000000013.quest_desc: ["Produza um Iron Storage Upgrade para ampliar o armazenamento."]
+	quest.FD00000000000014.title: "Controlador Central"
+	quest.FD00000000000014.quest_desc: ["Construa um Controller para conectar e administrar várias gavetas."]
+	quest.FD00000000000015.title: "Integração e Acabamento"
+	quest.FD00000000000015.quest_desc: ["Monte um Controller IO e uma Framing Table para avançar na integração e personalização do sistema."]
+	task.FD00000000000110.title: "Tenha uma gaveta completa de carvalho para um item."
+	task.FD00000000000111.title: "Tenha uma gaveta compactadora de três níveis."
+	task.FD00000000000112.title: "Tenha uma Drawer Key."
+	task.FD00000000000113.title: "Tenha um Iron Storage Upgrade."
+	task.FD00000000000114.title: "Tenha um Controller."
+	task.FD00000000000115.title: "Tenha um Controller IO."
+	task.FD00000000000116.title: "Tenha uma Framing Table."
+}

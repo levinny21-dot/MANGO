@@ -1,0 +1,26 @@
+{
+	quest.ED00000000000010.title: "Ferro Sob Pressão"
+	quest.ED00000000000010.quest_desc: ["Comprima o ferro para começar a trabalhar com a tecnologia pneumática."]
+	quest.ED00000000000011.title: "A Primeira Fonte de Ar"
+	quest.ED00000000000011.quest_desc: ["Construa um Air Compressor e prepare o fornecimento de ar comprimido para suas máquinas."]
+	quest.ED00000000000012.title: "Câmara de Pressão"
+	quest.ED00000000000012.quest_desc: ["Monte a estrutura básica de uma Pressure Chamber usando válvula e paredes próprias."]
+	quest.ED00000000000013.title: "Plástico de Alta Pressão"
+	quest.ED00000000000013.quest_desc: ["Produza plástico para avançar na fabricação de componentes pneumáticos."]
+	quest.ED00000000000014.title: "Circuito Impresso"
+	quest.ED00000000000014.quest_desc: ["Fabrique uma Printed Circuit Board, peça essencial para a automação avançada do mod."]
+	quest.ED00000000000015.title: "Linha de Montagem"
+	quest.ED00000000000015.quest_desc: ["Construa o Assembly Controller, o Assembly Laser e o Assembly Drill para automatizar a fabricação."]
+	quest.ED00000000000016.title: "Drone Pneumático"
+	quest.ED00000000000016.quest_desc: ["Monte seu primeiro drone e conclua a trilha introdutória do PneumaticCraft."]
+	task.ED00000000000110.title: "Tenha um lingote de ferro comprimido."
+	task.ED00000000000111.title: "Tenha um Air Compressor."
+	task.ED00000000000112.title: "Tenha uma Pressure Chamber Valve."
+	task.ED00000000000113.title: "Tenha uma Pressure Chamber Wall."
+	task.ED00000000000114.title: "Tenha plástico."
+	task.ED00000000000115.title: "Tenha uma Printed Circuit Board."
+	task.ED00000000000116.title: "Tenha um Assembly Controller."
+	task.ED00000000000117.title: "Tenha um Assembly Laser."
+	task.ED00000000000118.title: "Tenha um Assembly Drill."
+	task.ED00000000000119.title: "Tenha um Drone."
+}

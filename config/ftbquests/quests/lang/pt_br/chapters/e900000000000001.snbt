@@ -1,0 +1,14 @@
+{
+	quest.E900000000000010.title: "Estrutura de Máquina"
+	quest.E900000000000010.quest_desc: ["Fabrique um Simple Machine Frame, a base das máquinas do Industrial Foregoing."]
+	quest.E900000000000011.title: "Do Látex à Borracha"
+	quest.E900000000000011.quest_desc: ["Construa uma Latex Processing Unit para transformar látex em borracha."]
+	quest.E900000000000012.title: "Câmara de Dissolução"
+	quest.E900000000000012.quest_desc: ["Monte uma Dissolution Chamber para receitas industriais avançadas."]
+	quest.E900000000000013.title: "Triturador de Criaturas"
+	quest.E900000000000013.quest_desc: ["Construa um Mob Crusher e comece a automatizar a coleta de drops de criaturas."]
+	task.E900000000000110.title: "Tenha um Simple Machine Frame."
+	task.E900000000000111.title: "Tenha uma Latex Processing Unit."
+	task.E900000000000112.title: "Tenha uma Dissolution Chamber."
+	task.E900000000000113.title: "Tenha um Mob Crusher."
+}

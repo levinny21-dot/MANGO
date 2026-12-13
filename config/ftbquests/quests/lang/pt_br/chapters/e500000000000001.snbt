@@ -1,0 +1,8 @@
+{
+	quest.E500000000000010.title: "A Criatura Despedaçada"
+	quest.E500000000000010.quest_desc: ["Encontre e derrote o Shattered nas profundezas do Deeper and Darker."]
+	quest.E500000000000011.title: "Centípede Sculk"
+	quest.E500000000000011.quest_desc: ["Enfrente o Sculk Centipede e sobreviva ao perigo do mundo profundo."]
+	task.E500000000000110.title: "Derrote o Shattered."
+	task.E500000000000111.title: "Derrote o Sculk Centipede."
+}

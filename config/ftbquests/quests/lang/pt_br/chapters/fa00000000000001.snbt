@@ -1,0 +1,26 @@
+{
+	quest.FA00000000000010.title: "Controle de Multidões"
+	quest.FA00000000000010.quest_desc: ["Construa um Mob Fan para direcionar criaturas e organizar sua fazenda."]
+	quest.FA00000000000011.title: "Lâminas de Abate"
+	quest.FA00000000000011.quest_desc: ["Monte uma Saw, a máquina responsável por causar dano às criaturas da sua farm."]
+	quest.FA00000000000012.title: "Coleta Automática"
+	quest.FA00000000000012.quest_desc: ["Instale uma Absorption Hopper para recolher os itens produzidos pela sua farm."]
+	quest.FA00000000000013.title: "Experiência Fluida"
+	quest.FA00000000000013.quest_desc: ["Construa um XP Tap e obtenha um balde de Fluid XP para trabalhar com experiência líquida."]
+	quest.FA00000000000014.title: "Experiência Sólida"
+	quest.FA00000000000014.quest_desc: ["Monte um XP Solidifier e fabrique um molde vazio para converter experiência em itens."]
+	quest.FA00000000000015.title: "DNA de Criaturas"
+	quest.FA00000000000015.quest_desc: ["Consiga um Mob Swab e produza GM Chicken Feed para avançar na criação de criaturas."]
+	quest.FA00000000000016.title: "Geração Personalizada"
+	quest.FA00000000000016.quest_desc: ["Construa um Entity Spawner e conclua a introdução ao Mob Grinding Utils."]
+	task.FA00000000000110.title: "Tenha um Mob Fan."
+	task.FA00000000000111.title: "Tenha uma Saw."
+	task.FA00000000000112.title: "Tenha uma Absorption Hopper."
+	task.FA00000000000113.title: "Tenha um XP Tap."
+	task.FA00000000000114.title: "Tenha um balde de Fluid XP."
+	task.FA00000000000115.title: "Tenha um XP Solidifier."
+	task.FA00000000000116.title: "Tenha um molde de XP vazio."
+	task.FA00000000000117.title: "Tenha um Mob Swab."
+	task.FA00000000000118.title: "Tenha GM Chicken Feed."
+	task.FA00000000000119.title: "Tenha um Entity Spawner."
+}

@@ -1,0 +1,23 @@
+{
+	quest.F100000000000010.title: "Cristais de Menril"
+	quest.F100000000000010.quest_desc: ["Consiga um fragmento de Menril cristalizado para começar a trabalhar com os componentes do mod."]
+	quest.F100000000000011.title: "Cabos de Integração"
+	quest.F100000000000011.quest_desc: ["Fabrique um cabo para conectar os componentes da sua rede."]
+	quest.F100000000000012.title: "Extração de Recursos"
+	quest.F100000000000012.quest_desc: ["Construa um Squeezer para processar materiais e extrair seus componentes."]
+	quest.F100000000000013.title: "Secagem Controlada"
+	quest.F100000000000013.quest_desc: ["Monte uma Drying Basin para transformar os materiais processados."]
+	quest.F100000000000014.title: "Programação Lógica"
+	quest.F100000000000014.quest_desc: ["Construa um Logic Programmer e prepare-se para configurar variáveis."]
+	quest.F100000000000015.title: "Primeira Variável"
+	quest.F100000000000015.quest_desc: ["Fabrique uma Variable e avance para a lógica integrada."]
+	quest.F100000000000016.title: "Armazenamento de Energia"
+	quest.F100000000000016.quest_desc: ["Construa uma Energy Battery para armazenar energia na sua infraestrutura."]
+	task.F100000000000110.title: "Tenha um fragmento de Menril cristalizado."
+	task.F100000000000111.title: "Tenha um cabo."
+	task.F100000000000112.title: "Tenha um Squeezer."
+	task.F100000000000113.title: "Tenha uma Drying Basin."
+	task.F100000000000114.title: "Tenha um Logic Programmer."
+	task.F100000000000115.title: "Tenha uma Variable."
+	task.F100000000000116.title: "Tenha uma Energy Battery."
+}

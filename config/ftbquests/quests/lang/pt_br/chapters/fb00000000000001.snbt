@@ -1,0 +1,32 @@
+{
+	quest.FB00000000000010.title: "Urânio Refinado"
+	quest.FB00000000000010.quest_desc: ["Produza um lingote de Urânio para iniciar a construção do seu reator."]
+	quest.FB00000000000011.title: "Estrutura do Reator"
+	quest.FB00000000000011.quest_desc: ["Reúna a carcaça e o vidro para montar a estrutura do reator."]
+	quest.FB00000000000012.title: "Controle de Combustível"
+	quest.FB00000000000012.quest_desc: ["Fabrique a haste de combustível e a haste de controle para gerenciar a reação."]
+	quest.FB00000000000013.title: "Acesso e Energia"
+	quest.FB00000000000013.quest_desc: ["Instale o Power Tap e o Access Port para controlar a energia e o acesso ao reator."]
+	quest.FB00000000000014.title: "Reprocessamento de Cianita"
+	quest.FB00000000000014.quest_desc: ["Construa o Cyanite Reprocessor e obtenha Cianita para reaproveitar os subprodutos."]
+	quest.FB00000000000015.title: "Rotor da Turbina"
+	quest.FB00000000000015.quest_desc: ["Monte a carcaça, o rolamento, o eixo e a pá do rotor para construir uma turbina."]
+	quest.FB00000000000016.title: "Trocador de Calor"
+	quest.FB00000000000016.quest_desc: ["Construa a carcaça e os canais evaporador e condensador para avançar no aproveitamento térmico."]
+	task.FB00000000000110.title: "Tenha um lingote de Urânio."
+	task.FB00000000000111.title: "Tenha uma Reactor Casing."
+	task.FB00000000000112.title: "Tenha um Reactor Glass."
+	task.FB00000000000113.title: "Tenha uma Reactor Fuel Rod."
+	task.FB00000000000114.title: "Tenha uma Reactor Control Rod."
+	task.FB00000000000115.title: "Tenha um Reactor Power Tap."
+	task.FB00000000000116.title: "Tenha um Reactor Access Port."
+	task.FB00000000000117.title: "Tenha um Cyanite Reprocessor."
+	task.FB00000000000118.title: "Tenha um lingote de Cianita."
+	task.FB00000000000119.title: "Tenha uma Turbine Casing."
+	task.FB0000000000011A.title: "Tenha um Turbine Rotor Bearing."
+	task.FB0000000000011B.title: "Tenha um Turbine Rotor Shaft."
+	task.FB0000000000011C.title: "Tenha uma Turbine Rotor Blade."
+	task.FB0000000000011D.title: "Tenha uma Heat Exchanger Casing."
+	task.FB0000000000011E.title: "Tenha um Heat Exchanger Evaporator Channel."
+	task.FB0000000000011F.title: "Tenha um Heat Exchanger Condenser Channel."
+}

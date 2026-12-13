@@ -1,0 +1,17 @@
+{
+	quest.E100000000000010.title: "Liga Infundida"
+	quest.E100000000000010.quest_desc: ["Fabrique quatro Ligas Infundidas. Esta é a base da cadeia tecnológica do Oritech."]
+	quest.E100000000000011.title: "Núcleo de Máquina"
+	quest.E100000000000011.quest_desc: ["Construa o primeiro núcleo de máquina do Oritech."]
+	quest.E100000000000012.title: "Montagem Industrial"
+	quest.E100000000000012.quest_desc: ["Fabrique um Assembler do Oritech e comece a montar sua linha industrial."]
+	quest.E100000000000013.title: "Unidade de Processamento"
+	quest.E100000000000013.quest_desc: ["Produza uma unidade de processamento para avançar na cadeia."]
+	quest.E100000000000014.title: "Forja Atômica"
+	quest.E100000000000014.quest_desc: ["Construa a Forja Atômica. Você concluiu esta etapa da progressão do Oritech."]
+	task.E100000000000110.title: "Tenha quatro Ligas Infundidas."
+	task.E100000000000111.title: "Tenha um Núcleo de Máquina I."
+	task.E100000000000112.title: "Tenha um Assembler."
+	task.E100000000000113.title: "Tenha uma Unidade de Processamento."
+	task.E100000000000114.title: "Tenha uma Forja Atômica."
+}

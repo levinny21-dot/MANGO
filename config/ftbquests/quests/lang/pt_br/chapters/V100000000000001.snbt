@@ -1,0 +1,75 @@
+{
+	quest.V100000000000010.title: "O Primeiro Tronco"
+	quest.V100000000000010.quest_desc: ["Tudo começa com madeira. Quebre um tronco e prepare-se para construir suas primeiras ferramentas."]
+	quest.V100000000000011.title: "Bancada de Trabalho"
+	quest.V100000000000011.quest_desc: ["Monte uma bancada para começar a fabricar ferramentas e equipamentos."]
+	quest.V100000000000012.title: "Ferramenta de Madeira"
+	quest.V100000000000012.quest_desc: ["Faça sua primeira picareta. A idade da pedra está logo ali."]
+	quest.V100000000000013.title: "A Idade da Pedra"
+	quest.V100000000000013.quest_desc: ["Consiga uma picareta de pedra. Recompensa: 8 pães e 6 pontos de experiência."]
+	quest.V100000000000014.title: "Ferro à Vista"
+	quest.V100000000000014.quest_desc: ["Obtenha ferro para começar a fabricar equipamentos mais resistentes."]
+	quest.V100000000000015.title: "Defesa Básica"
+	quest.V100000000000015.quest_desc: ["Prepare um escudo. Nem todo problema se resolve batendo mais forte."]
+	quest.V100000000000016.title: "Brilho de Diamante"
+	quest.V100000000000016.quest_desc: ["Encontre seu primeiro diamante. Agora a aventura começa a ficar séria."]
+	quest.V100000000000017.title: "Dez Blocos para Outro Mundo"
+	quest.V100000000000017.quest_desc: ["Reúna obsidiana suficiente para montar um portal do Nether."]
+	quest.V100000000000018.title: "Acenda o Portal"
+	quest.V100000000000018.quest_desc: ["Prepare o isqueiro e abra o caminho para o Nether."]
+	quest.V100000000000019.title: "Calor da Fortaleza"
+	quest.V100000000000019.quest_desc: ["Consiga uma vara de blaze. Você vai precisar dela para chegar ao End."]
+	task.V100000000000110.title: "Tenha um tronco de carvalho."
+	task.V100000000000111.title: "Tenha uma bancada de trabalho."
+	task.V100000000000112.title: "Tenha uma picareta de madeira."
+	task.V100000000000113.title: "Tenha uma picareta de pedra."
+	task.V100000000000114.title: "Tenha um lingote de ferro."
+	task.V100000000000115.title: "Tenha um escudo."
+	task.V100000000000116.title: "Tenha um diamante."
+	task.V100000000000117.title: "Tenha 10 obsidianas."
+	task.V100000000000118.title: "Tenha um isqueiro."
+	task.V100000000000119.title: "Tenha uma vara de blaze."
+	quest.V100000000000021.title: "Por que você fez isso?"
+	quest.V100000000000021.quest_desc: ["Você realmente fabricou as cinco ferramentas de madeira? Todas elas? Essa missão secreta é só para quem não tem medo de desperdiçar madeira."]
+	quest.V100000000000022.title: "Santa Enxada!!!"
+	quest.V100000000000022.quest_desc: ["Uma enxada de Netherite. Não há explicação lógica. Só respeito."]
+	task.V100000000000121.title: "Tenha uma espada de madeira."
+	task.V100000000000122.title: "Tenha uma picareta de madeira."
+	task.V100000000000123.title: "Tenha um machado de madeira."
+	task.V100000000000124.title: "Tenha uma pá de madeira."
+	task.V100000000000125.title: "Tenha uma enxada de madeira."
+	task.V100000000000126.title: "Tenha uma enxada de Netherite."
+	quest.V100000000000023.title: "Pó de Blaze"
+	quest.V100000000000023.quest_desc: ["Transforme as varas de blaze em pó. Esse ingrediente será essencial para preparar poções e localizar a fortaleza do End."]
+	quest.V100000000000024.title: "Alquimia de Sobrevivência"
+	quest.V100000000000024.quest_desc: ["Construa um suporte de poções. Uma boa preparação pode salvar sua expedição."]
+	quest.V100000000000025.title: "O Melhor do Nether"
+	quest.V100000000000025.quest_desc: ["Obtenha um lingote de Netherite. Explore os restos ancestrais e melhore seu equipamento."]
+	quest.V100000000000026.title: "Pérolas do Fim"
+	quest.V100000000000026.quest_desc: ["Consiga uma pérola do Ender. Agora falta pouco para abrir o caminho até a dimensão final."]
+	quest.V100000000000027.title: "Olhos no Objetivo"
+	quest.V100000000000027.quest_desc: ["Fabrique um Olho do Ender e siga suas indicações até a fortaleza."]
+	quest.V100000000000029.title: "Além do Dragão"
+	quest.V100000000000029.quest_desc: ["Conquiste uma Elytra nas cidades do End. A jornada principal de Minecraft está concluída!"]
+	task.V100000000000127.title: "Tenha 2 pós de blaze."
+	task.V100000000000128.title: "Tenha um suporte de poções."
+	task.V100000000000129.title: "Tenha um lingote de Netherite."
+	task.V10000000000012A.title: "Tenha uma pérola do Ender."
+	task.V10000000000012B.title: "Tenha um Olho do Ender."
+	task.V10000000000012D.title: "Tenha uma Elytra."
+	quest.V100000000000030.title: "Visita ao Bafomé"
+	quest.V100000000000030.quest_desc: ["Você atravessou o portal e chegou ao Nether. Bem-vindo ao lar do Bafomé!"]
+	task.V100000000000130.title: "Entre na dimensão do Nether."
+	quest.V100000000000031.title: "Minhas mãos doem"
+	quest.V100000000000031.quest_desc: ["Quebrar madeira com as próprias mãos não é exatamente confortável. Quebre qualquer tronco ou madeira natural sem segurar ferramenta."]
+	task.V100000000000131.title: "Quebre um bloco de madeira com a mão vazia."
+	quest.V100000000000028.title: "Onde o Fim Começa"
+	quest.V100000000000028.quest_desc: ["Encontre uma Fortaleza. O portal para a dimensão do End está escondido em algum lugar de suas ruínas."]
+	task.V10000000000012C.title: "Encontre uma Fortaleza."
+	quest.V100000000000032.title: "O Dragão do Fim"
+	quest.V100000000000032.quest_desc: ["Atravesse o portal e derrote o Ender Dragon. Só então as cidades distantes estarão ao seu alcance."]
+	task.V100000000000132.title: "Derrote o Ender Dragon."
+	quest.V100000000000033.title: "Caçadores de Shulker"
+	quest.V100000000000033.quest_desc: ["Explore uma Cidade do End e consiga duas carapaças de Shulker. Elas serão úteis para guardar seus tesouros."]
+	task.V100000000000133.title: "Tenha duas carapaças de Shulker."
+}

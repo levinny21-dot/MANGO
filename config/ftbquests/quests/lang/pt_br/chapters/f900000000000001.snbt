@@ -1,0 +1,20 @@
+{
+	quest.F900000000000010.title: "Roteador Modular"
+	quest.F900000000000010.quest_desc: ["Construa um Modular Router para começar a automatizar o transporte e a manipulação de itens."]
+	quest.F900000000000011.title: "Módulo em Branco"
+	quest.F900000000000011.quest_desc: ["Fabrique um Blank Module para configurar as funções do seu roteador."]
+	quest.F900000000000012.title: "Envio de Itens"
+	quest.F900000000000012.quest_desc: ["Crie um Sender Module de nível 1 para enviar itens pela rede."]
+	quest.F900000000000013.title: "Coleta de Itens"
+	quest.F900000000000013.quest_desc: ["Fabrique um Puller Module de nível 1 para recolher itens automaticamente."]
+	quest.F900000000000014.title: "Quebra Automatizada"
+	quest.F900000000000014.quest_desc: ["Crie um Breaker Module e amplie as tarefas que seu roteador pode executar."]
+	quest.F900000000000015.title: "Velocidade Aprimorada"
+	quest.F900000000000015.quest_desc: ["Fabrique um Speed Upgrade para melhorar o desempenho do seu Modular Router."]
+	task.F900000000000110.title: "Tenha um Modular Router."
+	task.F900000000000111.title: "Tenha um Blank Module."
+	task.F900000000000112.title: "Tenha um Sender Module I."
+	task.F900000000000113.title: "Tenha um Puller Module I."
+	task.F900000000000114.title: "Tenha um Breaker Module."
+	task.F900000000000115.title: "Tenha um Speed Upgrade."
+}

@@ -1,0 +1,14 @@
+{
+	quest.E800000000000010.title: "Energia de Partida"
+	quest.E800000000000010.quest_desc: ["Construa um Furnator Starter para começar a gerar energia com Powah!."]
+	quest.E800000000000011.title: "Reserva de Energia"
+	quest.E800000000000011.quest_desc: ["Monte uma Energy Cell Starter para armazenar a energia produzida."]
+	quest.E800000000000012.title: "Infusão Energética"
+	quest.E800000000000012.quest_desc: ["Construa um Energizing Orb. Com ele e os rods próximos, você poderá energizar materiais."]
+	quest.E800000000000013.title: "Cristal Niotic"
+	quest.E800000000000013.quest_desc: ["Produza um Niotic Crystal no Energizing Orb e avance para os níveis superiores de energia."]
+	task.E800000000000110.title: "Tenha um Furnator Starter."
+	task.E800000000000111.title: "Tenha uma Energy Cell Starter."
+	task.E800000000000112.title: "Tenha um Energizing Orb."
+	task.E800000000000113.title: "Tenha um Niotic Crystal."
+}

@@ -1,0 +1,17 @@
+{
+	quest.EB00000000000010.title: "Coração da Rede"
+	quest.EB00000000000010.quest_desc: ["Construa um Controller e dê energia à sua primeira rede de armazenamento."]
+	quest.EB00000000000011.title: "Memória Digital"
+	quest.EB00000000000011.quest_desc: ["Monte um Disk Drive para guardar os discos de armazenamento."]
+	quest.EB00000000000012.title: "Acesso aos Dados"
+	quest.EB00000000000012.quest_desc: ["Construa um Grid para acessar os itens guardados na rede."]
+	quest.EB00000000000013.title: "Entrada Automática"
+	quest.EB00000000000013.quest_desc: ["Adicione um Importer e automatize a entrada de itens na rede."]
+	quest.EB00000000000014.title: "Fabricação Sob Demanda"
+	quest.EB00000000000014.quest_desc: ["Construa um Autocrafter e dê o primeiro passo para automatizar receitas."]
+	task.EB00000000000110.title: "Tenha um Controller."
+	task.EB00000000000111.title: "Tenha um Disk Drive."
+	task.EB00000000000112.title: "Tenha um Grid."
+	task.EB00000000000113.title: "Tenha um Importer."
+	task.EB00000000000114.title: "Tenha um Autocrafter."
+}

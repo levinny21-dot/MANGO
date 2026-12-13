@@ -4,3 +4,4 @@ logs/
 crash-reports/
 config/spark/tmp/
 config/ftbquests/quests/migrar_lang_ftbquests.py
+Add-Content .\.packwizignore "`na"

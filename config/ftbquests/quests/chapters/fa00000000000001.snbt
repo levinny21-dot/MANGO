@@ -1,29 +1,123 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "fa00000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "mob_grinding_utils:saw" }
- id: "FA00000000000001"
- images: [ ]
- order_index: 25
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "FA00000000000010" optional: false tasks: [{ id: "FA00000000000110" type: "item" item: { id: "mob_grinding_utils:fan" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000010"] dependency_requirement: "all_completed" id: "FA00000000000011" optional: false tasks: [{ id: "FA00000000000111" type: "item" item: { id: "mob_grinding_utils:saw" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000011"] dependency_requirement: "all_completed" id: "FA00000000000012" optional: false tasks: [{ id: "FA00000000000112" type: "item" item: { id: "mob_grinding_utils:absorption_hopper" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000012"] dependency_requirement: "all_completed" id: "FA00000000000013" optional: false tasks: [
-    { id: "FA00000000000113" type: "item" item: { id: "mob_grinding_utils:xp_tap" count: 1 } consume_items: false }
-    { id: "FA00000000000114" type: "item" item: { id: "mob_grinding_utils:fluid_xp_bucket" count: 1 } consume_items: false }
-  ] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000013"] dependency_requirement: "all_completed" id: "FA00000000000014" optional: false tasks: [
-    { id: "FA00000000000115" type: "item" item: { id: "mob_grinding_utils:xpsolidifier" count: 1 } consume_items: false }
-    { id: "FA00000000000116" type: "item" item: { id: "mob_grinding_utils:solid_xp_mould_blank" count: 1 } consume_items: false }
-  ] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000014"] dependency_requirement: "all_completed" id: "FA00000000000015" optional: false tasks: [
-    { id: "FA00000000000117" type: "item" item: { id: "mob_grinding_utils:mob_swab" count: 1 } consume_items: false }
-    { id: "FA00000000000118" type: "item" item: { id: "mob_grinding_utils:gm_chicken_feed" count: 1 } consume_items: false }
-  ] x: 20.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FA00000000000015"] dependency_requirement: "all_completed" id: "FA00000000000016" optional: false tasks: [{ id: "FA00000000000119" type: "item" item: { id: "mob_grinding_utils:entity_spawner" count: 1 } consume_items: false }] x: 24.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "fa00000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "mob_grinding_utils:saw"
+	}
+	id: "45BB67010D656FAB"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "2DFBFCC989AE8628"
+			tasks: [{
+				consume_items: false
+				id: "29FC93D2EF882421"
+				item: { count: 1, id: "mob_grinding_utils:fan" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6DEE1755C14CF78C"
+			tasks: [{
+				consume_items: false
+				id: "76F50B913F6ED39F"
+				item: { count: 1, id: "mob_grinding_utils:saw" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3E1E484236F80185"
+			tasks: [{
+				consume_items: false
+				id: "77BA56A5ADDC5661"
+				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7609116C57FDD85D"
+			tasks: [
+				{
+					consume_items: false
+					id: "535EE3CA7399C5B1"
+					item: { count: 1, id: "mob_grinding_utils:xp_tap" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "36E67487D9721F27"
+					item: { count: 1, id: "mob_grinding_utils:fluid_xp_bucket" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "24ADBD300D57FC44"
+			tasks: [
+				{
+					consume_items: false
+					id: "20C6B7B0C2BB37FE"
+					item: { count: 1, id: "mob_grinding_utils:xpsolidifier" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "14096465FF8223FE"
+					item: { count: 1, id: "mob_grinding_utils:solid_xp_mould_blank" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7CF4F425CB990E5E"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B92EB33CE1DE501"
+					item: { count: 1, id: "mob_grinding_utils:mob_swab" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0E7E45A3B7249B1A"
+					item: { count: 1, id: "mob_grinding_utils:gm_chicken_feed" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "419358AA85032B49"
+			tasks: [{
+				consume_items: false
+				id: "7EEE00BCBE7CD772"
+				item: { count: 1, id: "mob_grinding_utils:entity_spawner" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
 }

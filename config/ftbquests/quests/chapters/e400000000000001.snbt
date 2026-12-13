@@ -1,17 +1,167 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "e400000000000001"
- group: "C1A7D3E9B52F6408"
- icon: { id: "minecraft:wither_skeleton_skull" }
- id: "E400000000000001"
- images: [ ]
- order_index: 2
- quest_links: [ ]
- quests: [
-  { can_repeat: false id: "E400000000000010" optional: true rewards: [{ id: "E400000000000210" item: { count: 36 id: "minecraft:diamond" } type: "item" } { id: "E400000000000211" item: { count: 64 id: "minecraft:gold_ingot" } type: "item" } { id: "E400000000000212" type: "xp" xp: 100 }] tasks: [{ entity: "minecraft:warden" id: "E400000000000110" type: "kill" value: 1L }] x: 0.0d y: 0.0d }
-  { can_repeat: false id: "E400000000000011" optional: true rewards: [{ id: "E400000000000213" item: { count: 12 id: "minecraft:diamond" } type: "item" } { id: "E400000000000214" item: { count: 2 id: "minecraft:nether_star" } type: "item" } { id: "E400000000000215" type: "xp" xp: 60 }] tasks: [{ entity: "minecraft:wither" id: "E400000000000111" type: "kill" value: 1L }] x: 3.0d y: 0.0d }
-  { can_repeat: false id: "E400000000000012" optional: true rewards: [{ id: "E400000000000216" item: { count: 24 id: "minecraft:diamond" } type: "item" } { id: "E400000000000217" item: { count: 32 id: "minecraft:emerald" } type: "item" } { id: "E400000000000218" type: "xp" xp: 100 }] tasks: [{ entity: "minecraft:ender_dragon" id: "E400000000000112" type: "kill" value: 1L }] x: 6.0d y: 0.0d }
-  { can_repeat: false id: "E400000000000013" optional: true rewards: [{ id: "E400000000000219" item: { count: 8 id: "minecraft:diamond" } type: "item" } { id: "E400000000000220" item: { count: 24 id: "minecraft:prismarine_crystals" } type: "item" } { id: "E400000000000221" type: "xp" xp: 40 }] tasks: [{ entity: "minecraft:elder_guardian" id: "E400000000000113" type: "kill" value: 1L }] x: 9.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "e400000000000001"
+	group: ""
+	icon: {
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "0F076823889C3C28"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "56EED646F89E4B05"
+			optional: true
+			rewards: [
+				{
+					count: 36
+					id: "18D08A7E9949864E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "66BE8F8E5A90E174"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1069FAD4AC681F55"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "1375494CB5A9F68D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "185318B9130C31E9"
+			optional: true
+			rewards: [
+				{
+					count: 12
+					id: "7153CE6A32553CE0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0E8F1D4CEABCD760"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "1714EB22E09AE7BB"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "7F28362D5AD89320"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "09B0152CED75504D"
+			optional: true
+			rewards: [
+				{
+					count: 24
+					id: "20E5F86E464C9C66"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "62174F910A03A3A4"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "172AAEA7B3CA14DA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "0A0161A46AD1F795"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4AAD0AC0D5F302DF"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5874F7BA399DFF50"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 24
+					id: "1F2C8DB799E17EF6"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+				{
+					id: "390EAFAA1A6468E8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "2564E74717D3D86F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
 }

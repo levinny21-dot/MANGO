@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1857d4bef87b3527"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "minecraft:iron_ingot"
+	}
+	id: "1857D4BEF87B3527"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "3034F8C84C956121"
+			optional: true
+			rewards: [{
+				id: "413FE36E2609F6C3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2194B7AE2E8656AB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3A456F832BFE658E"
+			optional: true
+			rewards: [{
+				id: "233A36B88DBF38A8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0F9A192954948052"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7AFDE2B762E8D57B"
+			optional: true
+			rewards: [{
+				id: "5CDAA5CFA1B9CAAE"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "40117C97C73600AF"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "38121FB2F504610B"
+			optional: true
+			rewards: [{
+				id: "13AC4047FBD8756A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7159815508D636FD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: false
+			id: "2D518F04F22F59E8"
+			optional: true
+			rewards: [{
+				id: "43FDC98837928534"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "31D6F66611A71CBC"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+	]
+}

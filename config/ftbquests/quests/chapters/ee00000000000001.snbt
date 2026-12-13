@@ -1,20 +1,99 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "ee00000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "enderio:basic_capacitor" }
- id: "EE00000000000001"
- images: [ ]
- order_index: 14
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "EE00000000000010" optional: false tasks: [{ id: "EE00000000000110" type: "item" item: { id: "enderio:grains_of_infinity" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000010"] dependency_requirement: "all_completed" id: "EE00000000000011" optional: false tasks: [{ id: "EE00000000000111" type: "item" item: { id: "enderio:conductive_alloy_ingot" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000011"] dependency_requirement: "all_completed" id: "EE00000000000012" optional: false tasks: [{ id: "EE00000000000112" type: "item" item: { id: "enderio:basic_capacitor" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000012"] dependency_requirement: "all_completed" id: "EE00000000000013" optional: false tasks: [{ id: "EE00000000000113" type: "item" item: { id: "enderio:enchanter" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000013"] dependency_requirement: "all_completed" id: "EE00000000000014" optional: false tasks: [{ id: "EE00000000000114" type: "item" item: { id: "enderio:vat" count: 1 } consume_items: false }] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000014"] dependency_requirement: "all_completed" id: "EE00000000000015" optional: false tasks: [{ id: "EE00000000000115" type: "item" item: { id: "enderio:soul_engine" count: 1 } consume_items: false }] x: 20.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EE00000000000015"] dependency_requirement: "all_completed" id: "EE00000000000016" optional: false tasks: [{ id: "EE00000000000116" type: "item" item: { id: "enderio:powered_spawner" count: 1 } consume_items: false }] x: 24.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ee00000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "enderio:basic_capacitor"
+	}
+	id: "600DAEACA1754C10"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "7B1ED2543029889E"
+			tasks: [{
+				consume_items: false
+				id: "1A437678BEA50617"
+				item: { count: 1, id: "enderio:grains_of_infinity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2D897E53377E0BD5"
+			tasks: [{
+				consume_items: false
+				id: "427D089A5EFBF053"
+				item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "0C88630EA64B103B"
+			tasks: [{
+				consume_items: false
+				id: "0544051320C1C14E"
+				item: { count: 1, id: "enderio:basic_capacitor" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4627509A8F53376D"
+			tasks: [{
+				consume_items: false
+				id: "6676056ACB663C9C"
+				item: { count: 1, id: "enderio:enchanter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "38DFF10D2ED50130"
+			tasks: [{
+				consume_items: false
+				id: "202BB76D8CDC78B8"
+				item: { count: 1, id: "enderio:vat" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1C9108C67DA86C36"
+			tasks: [{
+				consume_items: false
+				id: "272DE96594EB1371"
+				item: { count: 1, id: "enderio:soul_engine" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "79B64458C5F61AD7"
+			tasks: [{
+				consume_items: false
+				id: "493E1647ACEAA5B8"
+				item: { count: 1, id: "enderio:powered_spawner" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
 }

@@ -1,24 +1,261 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "e300000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "ae2:controller" }
- id: "E300000000000001"
- images: [ ]
- order_index: 1
- quest_links: [ ]
- quests: [
-   { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E300000000000010" optional: false rewards: [{ id: "E300000000000210" type: "xp" xp: 15 }] tasks: [{ consume_items: false id: "E300000000000110" item: { count: 1 id: "ae2:controller" } type: "item" }] x: 0.0d y: 0.0d }
-   { can_repeat: false dependencies: ["E300000000000010"] dependency_requirement: "all_completed" id: "E300000000000013" optional: false rewards: [{ id: "E300000000000213" type: "xp" xp: 20 }] tasks: [{ consume_items: false id: "E300000000000113" item: { count: 1 id: "ae2:logic_processor" } type: "item" } { consume_items: false id: "E300000000000114" item: { count: 1 id: "ae2:calculation_processor" } type: "item" }] x: 2.0d y: -2.0d }
-   { can_repeat: false dependencies: ["E300000000000013"] dependency_requirement: "all_completed" id: "E300000000000014" optional: false rewards: [{ id: "E300000000000214" type: "xp" xp: 25 }] tasks: [{ consume_items: false id: "E300000000000115" item: { count: 2 id: "ae2:fluix_crystal" } type: "item" } { consume_items: false id: "E300000000000116" item: { count: 1 id: "ae2:energy_cell" } type: "item" }] x: 4.0d y: -2.0d }
-   { can_repeat: false dependencies: ["E300000000000014"] dependency_requirement: "all_completed" id: "E300000000000017" optional: false rewards: [{ id: "E300000000000217" type: "xp" xp: 25 }] tasks: [{ consume_items: false id: "E300000000000117" item: { count: 4 id: "ae2:blank_pattern" } type: "item" } { consume_items: false id: "E300000000000118" item: { count: 1 id: "ae2:pattern_provider" } type: "item" }] x: 6.0d y: -2.0d }
-   { can_repeat: false dependencies: ["E300000000000010"] dependency_requirement: "all_completed" id: "E300000000000015" optional: false rewards: [{ id: "E300000000000215" type: "xp" xp: 20 }] tasks: [{ consume_items: false id: "E300000000000119" item: { count: 8 id: "ae2:fluix_glass_cable" } type: "item" } { consume_items: false id: "E30000000000011A" item: { count: 4 id: "ae2:fluix_covered_cable" } type: "item" }] x: 2.0d y: 2.0d }
-   { can_repeat: false dependencies: ["E300000000000015"] dependency_requirement: "all_completed" id: "E300000000000016" optional: false rewards: [{ id: "E300000000000216" type: "xp" xp: 25 }] tasks: [{ consume_items: false id: "E30000000000011B" item: { count: 1 id: "ae2:terminal" } type: "item" } { consume_items: false id: "E30000000000011C" item: { count: 1 id: "ae2:item_storage_cell_1k" } type: "item" }] x: 4.0d y: 2.0d }
-   { can_repeat: false dependencies: ["E300000000000010", "E300000000000016", "E300000000000017"] dependency_requirement: "all_completed" id: "E300000000000011" optional: false rewards: [{ id: "E300000000000211" type: "xp" xp: 40 }] tasks: [{ consume_items: false id: "E300000000000111" item: { count: 1 id: "ae2:molecular_assembler" } type: "item" }] x: 8.0d y: 0.0d }
-   { can_repeat: false dependencies: ["E300000000000011"] dependency_requirement: "all_completed" id: "E300000000000012" optional: false rewards: [{ id: "E300000000000212" type: "xp" xp: 60 }] tasks: [{ consume_items: false id: "E300000000000112" item: { count: 1 id: "ae2:singularity" } type: "item" }] x: 11.0d y: 0.0d }
-   { can_repeat: false dependencies: ["E300000000000016"] dependency_requirement: "all_completed" id: "E300000000000018" optional: true rewards: [{ id: "E300000000000218" type: "xp" xp: 20 }] tasks: [{ consume_items: false id: "E30000000000011D" item: { count: 1 id: "ae2:item_storage_cell_4k" } type: "item" }] x: 6.0d y: 4.0d }
-   { can_repeat: false dependencies: ["E300000000000016"] dependency_requirement: "all_completed" id: "E300000000000019" optional: true rewards: [{ id: "E300000000000219" type: "xp" xp: 30 }] tasks: [{ consume_items: false id: "E30000000000011E" item: { count: 1 id: "ae2:wireless_terminal" } type: "item" } { consume_items: false id: "E30000000000011F" item: { count: 1 id: "ae2:wireless_access_point" } type: "item" }] x: 8.0d y: 4.0d }
-   { can_repeat: false dependencies: ["E300000000000011"] dependency_requirement: "all_completed" id: "E30000000000001A" optional: true rewards: [{ id: "E30000000000021A" type: "xp" xp: 30 }] tasks: [{ consume_items: false id: "E300000000000120" item: { count: 8 id: "ae2:fluix_smart_dense_cable" } type: "item" } { consume_items: false id: "E300000000000121" item: { count: 1 id: "ae2:monitor" } type: "item" }] x: 8.0d y: -4.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "e300000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "79ACCCDA0BBBDDF4"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "6EE5C41FAA99FE88"
+			rewards: [{
+				id: "218972891178CB6E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				consume_items: false
+				id: "47A430EC20B50A72"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "0708EC02EFA6AFAA"
+			rewards: [{
+				id: "74788102EBAE551E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "35F4853E2D4AF8B3"
+					item: { count: 1, id: "ae2:logic_processor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "17BD0C23C680BB69"
+					item: { count: 1, id: "ae2:calculation_processor" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			can_repeat: false
+			id: "22C0CC60BF9039E8"
+			rewards: [{
+				id: "5B9DC13252909697"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "235E542B188F14ED"
+					item: { count: 1, id: "ae2:fluix_crystal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4E39A4E578842799"
+					item: { count: 1, id: "ae2:energy_cell" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			can_repeat: false
+			id: "6DA39C319F044224"
+			rewards: [{
+				id: "6B2F620284AD83B7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "745525FD04307C1C"
+					item: { count: 1, id: "ae2:blank_pattern" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "63D11033E3C42460"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			can_repeat: false
+			id: "4020AF28D1D4FE1B"
+			rewards: [{
+				id: "6E8B97D541307E60"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "49AF989309B82881"
+					item: { count: 1, id: "ae2:fluix_glass_cable" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5DCB9B15F800D03E"
+					item: { count: 1, id: "ae2:fluix_covered_cable" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: false
+			id: "3F945B7F357E0CCD"
+			rewards: [{
+				id: "153533EBFF8CFBDA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "25B54F497E84F568"
+					item: { count: 1, id: "ae2:terminal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B2D32D325E13AA4"
+					item: { count: 1, id: "ae2:item_storage_cell_1k" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: false
+			id: "311735CECC60333E"
+			rewards: [{
+				id: "550ACE27C45BC00C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				consume_items: false
+				id: "30CCB1380BA9F210"
+				item: { count: 1, id: "ae2:molecular_assembler" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "08A01F53D8F44E49"
+			rewards: [{
+				id: "20D3B59502698145"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				consume_items: false
+				id: "41381ABF4B712AB4"
+				item: { count: 1, id: "ae2:singularity" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1B0DDF872455C5ED"
+			optional: true
+			rewards: [{
+				id: "46FB2FAF2067B413"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1BA2D5252A88E72D"
+				item: { count: 1, id: "ae2:item_storage_cell_4k" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: false
+			id: "635B87C528830859"
+			optional: true
+			rewards: [{
+				id: "20958B09EDDF7980"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "4960B5D835B82528"
+					item: { count: 1, id: "ae2:wireless_terminal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B9BA1DE1A9AB671"
+					item: { count: 1, id: "ae2:wireless_access_point" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: false
+			id: "1E0FAA2811C9822A"
+			optional: true
+			rewards: [{
+				id: "5ED03ADDF1ECC152"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "525AEC3EBDDD8A88"
+					item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C8CECE47D7AF450"
+					item: { count: 1, id: "ae2:monitor" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+	]
 }

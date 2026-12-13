@@ -48,7 +48,7 @@ No Prism Launcher, abra:
 Ative **Substituir configurações globais** e, no campo **Pré-lançamento**, adicione:
 
 ```text
-"$INST_JAVA" -jar "packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/levinny21-dot/MANGO/main/pack.toml
+"$INST_JAVA" -jar "packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/levinny21-dot/Mango/main/pack.toml
 ```
 
 Salve as configurações e inicie a instância. Na primeira execução, o Packwiz fará o download dos mods e dos arquivos necessários.
@@ -63,7 +63,7 @@ O **FTB Quests** reúne os capítulos de tecnologia e os demais desafios. As mis
 
 ## 🐛 Problemas
 
-Se encontrar erros, incompatibilidades ou dificuldades para instalar ou iniciar o modpack, abra uma [Issue no GitHub](https://github.com/levinny21-dot/MANGO/issues), informando:
+Se encontrar erros, incompatibilidades ou dificuldades para instalar ou iniciar o modpack, abra uma [Issue no GitHub](https://github.com/levinny21-dot/Mango/issues), informando:
 
 - O que você estava fazendo quando o erro aconteceu.
 - A mensagem de erro, se houver.

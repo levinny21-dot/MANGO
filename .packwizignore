@@ -1,0 +1,6 @@
+﻿*.log
+*.log.gz
+logs/
+crash-reports/
+config/spark/tmp/
+config/ftbquests/quests/migrar_lang_ftbquests.py

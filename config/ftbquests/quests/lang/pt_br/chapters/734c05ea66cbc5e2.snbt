@@ -1,27 +1,19 @@
 {
-	quest.69C8789B850D482D.title: "Núcleo do Reator Estelar"
-	quest.69C8789B850D482D.quest_desc: ["O coração energético da Mango Star. Construa o núcleo e prepare-se para os próximos componentes."]
-	quest.33355242B44453B1.title: "Singularidade Quântica"
-	quest.33355242B44453B1.quest_desc: ["Comprima energia e matéria em uma singularidade quântica."]
-	quest.563104A571D6DA3B.title: "Matriz Autônoma"
-	quest.563104A571D6DA3B.quest_desc: ["Crie uma matriz capaz de coordenar a automação da estrela."]
-	quest.6BD3B4644B3B9D1A.title: "Fragmento do Vazio"
-	quest.6BD3B4644B3B9D1A.quest_desc: ["Extraia um fragmento das profundezas do vazio."]
-	quest.6ABDA458BAF4AA3F.title: "Estrela Morta"
-	quest.6ABDA458BAF4AA3F.quest_desc: ["Forje uma estrela morta, um dos componentes mais raros do projeto."]
-	quest.7B94EBACD404E256.title: "Projeto de Montagem"
-	quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes da Mango Star para receber o projeto de montagem."]
-	task.290EE4587CDDE161.title: "Tenha o Núcleo do Reator Estelar."
-	task.3C26D71B1B6CB3B3.title: "Tenha um Núcleo do Reator Estelar."
-	task.384C2E4608AD84E9.title: "Tenha uma Singularidade Quântica."
-	task.155147F3A19843F7.title: "Tenha uma Matriz Autônoma."
-	task.15100B86ECBD7806.title: "Tenha um Fragmento do Vazio."
-	task.200202134B98B4FB.title: "Tenha uma Estrela Morta."
-	task.12326F2CDC39DE90.title: "Tenha a Mango Star."
-	task.290EE4587CDDE162.title: "Tenha a Singularidade Quântica."
-	task.290EE4587CDDE163.title: "Tenha a Matriz Autônoma."
-	task.290EE4587CDDE164.title: "Tenha o Fragmento do Vazio."
-	task.290EE4587CDDE165.title: "Tenha a Estrela Morta."
-	quest.570222AE85F3EA42.title: "Mango Star"
-	quest.570222AE85F3EA42.quest_desc: ["Finalize a montagem e entregue a Mango Star. Este é o grande objetivo do modpack."]
+	quest.33355242B44453B1.title: "Projeto: Núcleo do Reator Estelar"
+	quest.570222AE85F3EA42.title: "Tech Star"
+	quest.6BD3B4644B3B9D1A.title: "Projeto: Fragmento do Vazio"
+	quest.7B94EBACD404E256.title: "Projeto: Tech Star"
+	task.12326F2CDC39DE90.title: "Tenha a Tech Star no inventário."
+	quest.69C8789B850D482D.quest_desc: ["Fabrique o Núcleo do Reator Estelar com os componentes industriais do Oritech."]
+	quest.563104A571D6DA3B.quest_desc: ["Construa a Matriz Autônoma combinando processamento industrial e automação do AE2."]
+	quest.6ABDA458BAF4AA3F.quest_desc: ["Depois da Auditoria Universal, fabrique a Estrela Morta: o último componente necessário para a Tech Star."]
+	task.3C26D71B1B6CB3B3.title: "Tenha o Núcleo do Reator Estelar no inventário."
+	task.384C2E4608AD84E9.title: "Tenha a Singularidade Quântica no inventário."
+	task.155147F3A19843F7.title: "Tenha a Matriz Autônoma no inventário."
+	task.15100B86ECBD7806.title: "Tenha o Fragmento do Vazio no inventário."
+	task.200202134B98B4FB.title: "Tenha a Estrela Morta no inventário."
+	quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
+	quest.570222AE85F3EA42.quest_desc: ["Fabrique a Tech Star usando os cinco componentes e o projeto final. A tarefa apenas registra a conquista: o item não será consumido."]
+	quest.6BD3B4644B3B9D1A.quest_desc: ["Crie um Fragmento do Vazio com materiais encontrados nas profundezas e energia concentrada."]
+	quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes fabricados e conclua esta etapa para receber o projeto da Tech Star. A receita final exige os cinco componentes e este projeto."]
 }

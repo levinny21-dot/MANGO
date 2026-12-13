@@ -1,25 +1,119 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "fc00000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "sophisticatedstorage:controller" }
- id: "FC00000000000001"
- images: [ ]
- order_index: 27
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "FC00000000000010" optional: false tasks: [{ id: "FC00000000000110" type: "item" item: { id: "sophisticatedstorage:barrel" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000010"] dependency_requirement: "all_completed" id: "FC00000000000011" optional: false tasks: [{ id: "FC00000000000111" type: "item" item: { id: "sophisticatedstorage:chest" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000011"] dependency_requirement: "all_completed" id: "FC00000000000012" optional: false tasks: [{ id: "FC00000000000112" type: "item" item: { id: "sophisticatedstorage:shulker_box" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000012"] dependency_requirement: "all_completed" id: "FC00000000000013" optional: false tasks: [{ id: "FC00000000000113" type: "item" item: { id: "sophisticatedstorage:storage_tool" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000013"] dependency_requirement: "all_completed" id: "FC00000000000014" optional: false tasks: [{ id: "FC00000000000114" type: "item" item: { id: "sophisticatedstorage:basic_tier_upgrade" count: 1 } consume_items: false }] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000014"] dependency_requirement: "all_completed" id: "FC00000000000015" optional: false tasks: [{ id: "FC00000000000115" type: "item" item: { id: "sophisticatedstorage:controller" count: 1 } consume_items: false }] x: 20.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FC00000000000015"] dependency_requirement: "all_completed" id: "FC00000000000016" optional: false tasks: [
-    { id: "FC00000000000116" type: "item" item: { id: "sophisticatedstorage:storage_link" count: 1 } consume_items: false }
-    { id: "FC00000000000117" type: "item" item: { id: "sophisticatedstorage:storage_io" count: 1 } consume_items: false }
-    { id: "FC00000000000118" type: "item" item: { id: "sophisticatedstorage:storage_input" count: 1 } consume_items: false }
-    { id: "FC00000000000119" type: "item" item: { id: "sophisticatedstorage:storage_output" count: 1 } consume_items: false }
-  ] x: 24.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "fc00000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "sophisticatedstorage:controller"
+	}
+	id: "6F5EBB9D98EB7BAA"
+	images: [ ]
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "1129B5F6A71E3A8F"
+			tasks: [{
+				consume_items: false
+				id: "3F4EBC61258218F8"
+				item: { count: 1, id: "sophisticatedstorage:barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "0897634C2614FFEC"
+			tasks: [{
+				consume_items: false
+				id: "677A193D89EAAD61"
+				item: { count: 1, id: "sophisticatedstorage:chest" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "649F6C4B82A57376"
+			tasks: [{
+				consume_items: false
+				id: "1923A2A042B6C36F"
+				item: { count: 1, id: "sophisticatedstorage:shulker_box" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "74B35553C68338F5"
+			tasks: [{
+				consume_items: false
+				id: "757E3940DBFFF9A3"
+				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1588FDB4FF2DACF7"
+			tasks: [{
+				consume_items: false
+				id: "4A78BAE8AE165638"
+				item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "56C323FD9ABEC100"
+			tasks: [{
+				consume_items: false
+				id: "3DDF440396F855EB"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6A60E02CC2BAF2C8"
+			tasks: [
+				{
+					consume_items: false
+					id: "29DCDA123354D784"
+					item: { count: 1, id: "sophisticatedstorage:storage_link" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5A25F9912E24D9F2"
+					item: { count: 1, id: "sophisticatedstorage:storage_io" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1A670389F346B571"
+					item: { count: 1, id: "sophisticatedstorage:storage_input" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5D1D2F5239E10087"
+					item: { count: 1, id: "sophisticatedstorage:storage_output" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
 }

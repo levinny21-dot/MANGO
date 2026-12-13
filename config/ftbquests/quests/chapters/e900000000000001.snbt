@@ -1,17 +1,63 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "e900000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "industrialforegoing:latex_processing_unit" }
- id: "E900000000000001"
- images: [ ]
- order_index: 5
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E900000000000010" optional: false tasks: [{ id: "E900000000000110" type: "item" item: { id: "industrialforegoing:machine_frame_simple" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["E900000000000010"] dependency_requirement: "all_completed" id: "E900000000000011" optional: false tasks: [{ id: "E900000000000111" type: "item" item: { id: "industrialforegoing:latex_processing_unit" count: 1 } consume_items: false }] x: 3.0d y: 0.0d }
-  { can_repeat: false dependencies: ["E900000000000011"] dependency_requirement: "all_completed" id: "E900000000000012" optional: false tasks: [{ id: "E900000000000112" type: "item" item: { id: "industrialforegoing:dissolution_chamber" count: 1 } consume_items: false }] x: 6.0d y: 0.0d }
-  { can_repeat: false dependencies: ["E900000000000012"] dependency_requirement: "all_completed" id: "E900000000000013" optional: false tasks: [{ id: "E900000000000113" type: "item" item: { id: "industrialforegoing:mob_crusher" count: 1 } consume_items: false }] x: 9.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "e900000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "industrialforegoing:latex_processing_unit"
+	}
+	id: "0E610ED90B4A1199"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "4760470695D2E7C5"
+			tasks: [{
+				consume_items: false
+				id: "1499E5708D5484D9"
+				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1636B5DB97519AA5"
+			tasks: [{
+				consume_items: false
+				id: "0C992680FD4DB926"
+				item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7811EFC589859C69"
+			tasks: [{
+				consume_items: false
+				id: "3F47DDFE71ACC376"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "58F572437B26D2EC"
+			tasks: [{
+				consume_items: false
+				id: "535CB71096FF6695"
+				item: { count: 1, id: "industrialforegoing:mob_crusher" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
 }

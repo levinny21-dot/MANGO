@@ -1,17 +1,63 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "f300000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "rftoolspower:cell1" }
- id: "F300000000000001"
- images: [ ]
- order_index: 18
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "F300000000000010" optional: false tasks: [{ id: "F300000000000110" type: "item" item: { id: "rftoolspower:coalgenerator" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F300000000000010"] dependency_requirement: "all_completed" id: "F300000000000011" optional: false tasks: [{ id: "F300000000000111" type: "item" item: { id: "rftoolspower:power_core1" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F300000000000011"] dependency_requirement: "all_completed" id: "F300000000000012" optional: false tasks: [{ id: "F300000000000112" type: "item" item: { id: "rftoolspower:cell1" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F300000000000012"] dependency_requirement: "all_completed" id: "F300000000000013" optional: false tasks: [{ id: "F300000000000113" type: "item" item: { id: "rftoolspower:cell2" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "f300000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "rftoolspower:cell1"
+	}
+	id: "4F79B416F16ADBB1"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "2D366210F6DEB922"
+			tasks: [{
+				consume_items: false
+				id: "17DFF1412CC5E98D"
+				item: { count: 1, id: "rftoolspower:coalgenerator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "019AAAC57A32F427"
+			tasks: [{
+				consume_items: false
+				id: "6A7E4A49C371B714"
+				item: { count: 1, id: "rftoolspower:power_core1" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "62222354CFB0E0E4"
+			tasks: [{
+				consume_items: false
+				id: "002A9F49AF206029"
+				item: { count: 1, id: "rftoolspower:cell1" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "24793B9D524E852D"
+			tasks: [{
+				consume_items: false
+				id: "0972F63AA93043AA"
+				item: { count: 1, id: "rftoolspower:cell2" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
 }

@@ -1,19 +1,87 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "f900000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "modularrouters:modular_router" }
- id: "F900000000000001"
- images: [ ]
- order_index: 24
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "F900000000000010" optional: false tasks: [{ id: "F900000000000110" type: "item" item: { id: "modularrouters:modular_router" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F900000000000010"] dependency_requirement: "all_completed" id: "F900000000000011" optional: false tasks: [{ id: "F900000000000111" type: "item" item: { id: "modularrouters:blank_module" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F900000000000011"] dependency_requirement: "all_completed" id: "F900000000000012" optional: false tasks: [{ id: "F900000000000112" type: "item" item: { id: "modularrouters:sender_module_1" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F900000000000012"] dependency_requirement: "all_completed" id: "F900000000000013" optional: false tasks: [{ id: "F900000000000113" type: "item" item: { id: "modularrouters:puller_module_1" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F900000000000013"] dependency_requirement: "all_completed" id: "F900000000000014" optional: false tasks: [{ id: "F900000000000114" type: "item" item: { id: "modularrouters:breaker_module" count: 1 } consume_items: false }] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F900000000000014"] dependency_requirement: "all_completed" id: "F900000000000015" optional: false tasks: [{ id: "F900000000000115" type: "item" item: { id: "modularrouters:speed_upgrade" count: 1 } consume_items: false }] x: 20.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "f900000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "modularrouters:modular_router"
+	}
+	id: "3AAF1966460C644B"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "49D7E9759DE57975"
+			tasks: [{
+				consume_items: false
+				id: "7BEF5C472D2ADFA4"
+				item: { count: 1, id: "modularrouters:modular_router" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4E99073040E2DD9E"
+			tasks: [{
+				consume_items: false
+				id: "0641FB8BB20BAB60"
+				item: { count: 1, id: "modularrouters:blank_module" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3C1397BD416F0D45"
+			tasks: [{
+				consume_items: false
+				id: "6E7BCDC1B697CCC3"
+				item: { count: 1, id: "modularrouters:sender_module_1" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6C352CB4EAA1AD9D"
+			tasks: [{
+				consume_items: false
+				id: "4C43160E511C6D65"
+				item: { count: 1, id: "modularrouters:puller_module_1" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "172BFD98F8E89949"
+			tasks: [{
+				consume_items: false
+				id: "79D50D01E13598D9"
+				item: { count: 1, id: "modularrouters:breaker_module" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6882110EA362BD6B"
+			tasks: [{
+				consume_items: false
+				id: "14BE7159AA41F163"
+				item: { count: 1, id: "modularrouters:speed_upgrade" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+	]
 }

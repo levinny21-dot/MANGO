@@ -1,22 +1,95 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "fd00000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "storagedrawers:oak_full_drawers_1" }
- id: "FD00000000000001"
- images: [ ]
- order_index: 28
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "FD00000000000010" optional: false tasks: [{ id: "FD00000000000110" type: "item" item: { id: "storagedrawers:oak_full_drawers_1" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FD00000000000010"] dependency_requirement: "all_completed" id: "FD00000000000011" optional: false tasks: [{ id: "FD00000000000111" type: "item" item: { id: "storagedrawers:compacting_drawers_3" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FD00000000000011"] dependency_requirement: "all_completed" id: "FD00000000000012" optional: false tasks: [{ id: "FD00000000000112" type: "item" item: { id: "storagedrawers:drawer_key" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FD00000000000012"] dependency_requirement: "all_completed" id: "FD00000000000013" optional: false tasks: [{ id: "FD00000000000113" type: "item" item: { id: "storagedrawers:iron_storage_upgrade" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FD00000000000013"] dependency_requirement: "all_completed" id: "FD00000000000014" optional: false tasks: [{ id: "FD00000000000114" type: "item" item: { id: "storagedrawers:controller" count: 1 } consume_items: false }] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["FD00000000000014"] dependency_requirement: "all_completed" id: "FD00000000000015" optional: false tasks: [
-    { id: "FD00000000000115" type: "item" item: { id: "storagedrawers:controller_io" count: 1 } consume_items: false }
-    { id: "FD00000000000116" type: "item" item: { id: "storagedrawers:framing_table" count: 1 } consume_items: false }
-  ] x: 20.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "fd00000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "storagedrawers:oak_full_drawers_1"
+	}
+	id: "3F435FB7E7DB5083"
+	images: [ ]
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "0CDDD639CB4A0474"
+			tasks: [{
+				consume_items: false
+				id: "344AB383ED82A47F"
+				item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1D9D5ABA22E874EC"
+			tasks: [{
+				consume_items: false
+				id: "1AD4BB085202B5CB"
+				item: { count: 1, id: "storagedrawers:compacting_drawers_3" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "5F690CF954578703"
+			tasks: [{
+				consume_items: false
+				id: "0BF0FEE108CCC7DA"
+				item: { count: 1, id: "storagedrawers:drawer_key" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1FA51F8CB2FE99F4"
+			tasks: [{
+				consume_items: false
+				id: "06F364493AF20EF1"
+				item: { count: 1, id: "storagedrawers:iron_storage_upgrade" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "63296864E437978A"
+			tasks: [{
+				consume_items: false
+				id: "6F6BDE39F63BC0A3"
+				item: { count: 1, id: "storagedrawers:controller" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "19B2D26C20549E92"
+			tasks: [
+				{
+					consume_items: false
+					id: "4131631BDB9D8F79"
+					item: { count: 1, id: "storagedrawers:controller_io" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "515E45CE38E86520"
+					item: { count: 1, id: "storagedrawers:framing_table" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+	]
 }

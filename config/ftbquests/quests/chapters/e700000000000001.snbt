@@ -1,16 +1,51 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "e700000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "actuallyadditions:atomic_reconstructor" }
- id: "E700000000000001"
- images: [ ]
- order_index: 3
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E700000000000010" optional: false tasks: [{ id: "E700000000000110" type: "item" item: { id: "actuallyadditions:atomic_reconstructor" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["E700000000000010"] dependency_requirement: "all_completed" id: "E700000000000011" optional: false tasks: [{ id: "E700000000000111" type: "item" item: { id: "actuallyadditions:crusher" count: 1 } consume_items: false }] x: 3.0d y: 0.0d }
-  { can_repeat: false dependencies: ["E700000000000011"] dependency_requirement: "all_completed" id: "E700000000000012" optional: false tasks: [{ id: "E700000000000112" type: "item" item: { id: "actuallyadditions:empowerer" count: 1 } consume_items: false }] x: 6.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "e700000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "actuallyadditions:atomic_reconstructor"
+	}
+	id: "65B0BC2687824455"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "3A6CB5EBA914C6AB"
+			tasks: [{
+				consume_items: false
+				id: "3EF03F5365E88781"
+				item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3246DECB739A3D45"
+			tasks: [{
+				consume_items: false
+				id: "675A53F4E076DA2F"
+				item: { count: 1, id: "actuallyadditions:crusher" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "09F1FB8DE7E2A758"
+			tasks: [{
+				consume_items: false
+				id: "7EE324D66690BBB5"
+				item: { count: 1, id: "actuallyadditions:empowerer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
 }

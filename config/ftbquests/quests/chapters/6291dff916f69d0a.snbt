@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6291dff916f69d0a"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "6291DFF916F69D0A"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "4AC42E4562932F08"
+			optional: true
+			rewards: [{
+				id: "7827281824E63DDC"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "798763F8FB2AB361"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "500A1035022D5980"
+			optional: true
+			rewards: [{
+				id: "0C33F952415F4EC8"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "2DAFBDCE60DF158D"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "23962AB9EFCF61B0"
+			optional: true
+			rewards: [{
+				id: "23DEF6AE86A2A0AA"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "756E5D0F83DE1A2F"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6CBEC067FD54F8CF"
+			optional: true
+			rewards: [{
+				id: "27A0CC1680720CBE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "0D32B56ECC0B966C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

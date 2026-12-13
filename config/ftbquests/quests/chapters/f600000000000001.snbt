@@ -1,32 +1,125 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "f600000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "colossal_reactors:reactor_controller" }
- id: "F600000000000001"
- images: [ ]
- order_index: 21
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "F600000000000010" optional: false tasks: [{ id: "F600000000000110" type: "item" item: { id: "colossal_reactors:uranium_ingot" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F600000000000010"] dependency_requirement: "all_completed" id: "F600000000000011" optional: false tasks: [
-    { id: "F600000000000111" type: "item" item: { id: "colossal_reactors:reactor_controller" count: 1 } consume_items: false }
-    { id: "F600000000000112" type: "item" item: { id: "colossal_reactors:reactor_casing" count: 1 } consume_items: false }
-    { id: "F600000000000113" type: "item" item: { id: "colossal_reactors:reactor_glass" count: 1 } consume_items: false }
-  ] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F600000000000011"] dependency_requirement: "all_completed" id: "F600000000000012" optional: false tasks: [
-    { id: "F600000000000114" type: "item" item: { id: "colossal_reactors:reactor_rod" count: 1 } consume_items: false }
-    { id: "F600000000000115" type: "item" item: { id: "colossal_reactors:power_port" count: 1 } consume_items: false }
-  ] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F600000000000012"] dependency_requirement: "all_completed" id: "F600000000000013" optional: false tasks: [{ id: "F600000000000116" type: "item" item: { id: "colossal_reactors:reactor_builder" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F600000000000013"] dependency_requirement: "all_completed" id: "F600000000000014" optional: false tasks: [
-    { id: "F600000000000117" type: "item" item: { id: "colossal_reactors:melter" count: 1 } consume_items: false }
-    { id: "F600000000000118" type: "item" item: { id: "colossal_reactors:radiation_scrubber" count: 1 } consume_items: false }
-  ] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F600000000000014"] dependency_requirement: "all_completed" id: "F600000000000015" optional: false tasks: [
-    { id: "F600000000000119" type: "item" item: { id: "colossal_reactors:turbine_controller" count: 1 } consume_items: false }
-    { id: "F60000000000011A" type: "item" item: { id: "colossal_reactors:turbine_blade" count: 1 } consume_items: false }
-  ] x: 20.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "f600000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "colossal_reactors:reactor_controller"
+	}
+	id: "73A5238B1563EAB5"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "5BD9966439D7B3E5"
+			tasks: [{
+				consume_items: false
+				id: "7742C5C69F67377C"
+				item: { count: 1, id: "colossal_reactors:uranium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "03125DC9D332B433"
+			tasks: [
+				{
+					consume_items: false
+					id: "59EE72ECD577F080"
+					item: { count: 1, id: "colossal_reactors:reactor_controller" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3F74FE4730769521"
+					item: { count: 1, id: "colossal_reactors:reactor_casing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "07E3A4353AC38A48"
+					item: { count: 1, id: "colossal_reactors:reactor_glass" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "27131B8C30655C15"
+			tasks: [
+				{
+					consume_items: false
+					id: "39B8E0FFB126C839"
+					item: { count: 1, id: "colossal_reactors:reactor_rod" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "270CEC352AAB4285"
+					item: { count: 1, id: "colossal_reactors:power_port" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "636ABD4E511F64D8"
+			tasks: [{
+				consume_items: false
+				id: "11C691EBEBD2A1B7"
+				item: { count: 1, id: "colossal_reactors:reactor_builder" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3FD6729DFC6CA431"
+			tasks: [
+				{
+					consume_items: false
+					id: "2D82B8D249FEA912"
+					item: { count: 1, id: "colossal_reactors:melter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C31D4F6700E053A"
+					item: { count: 1, id: "colossal_reactors:radiation_scrubber" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "39C6C11DA99C8511"
+			tasks: [
+				{
+					consume_items: false
+					id: "229E57A663034EF6"
+					item: { count: 1, id: "colossal_reactors:turbine_controller" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1796C23B9646ABBF"
+					item: { count: 1, id: "colossal_reactors:turbine_blade" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+	]
 }

@@ -1,18 +1,139 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "a320000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "appflux:energy_processor" }
- id: "A320000000000001"
- images: [ ]
- order_index: 31
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["E300000000000014"] dependency_requirement: "all_completed" id: "A320000000000010" optional: false rewards: [{ id: "A320000000000210" type: "xp" xp: 20 }] tasks: [{ consume_items: false id: "A320000000000110" item: { count: 2 id: "appflux:redstone_crystal" } type: "item" } { consume_items: false id: "A320000000000111" item: { count: 1 id: "appflux:charged_redstone" } type: "item" }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["A320000000000010"] dependency_requirement: "all_completed" id: "A320000000000011" optional: false rewards: [{ id: "A320000000000211" type: "xp" xp: 25 }] tasks: [{ consume_items: false id: "A320000000000112" item: { count: 1 id: "appflux:printed_energy_processor" } type: "item" } { consume_items: false id: "A320000000000113" item: { count: 1 id: "appflux:energy_processor" } type: "item" }] x: 2.0d y: 0.0d }
-  { can_repeat: false dependencies: ["A320000000000011"] dependency_requirement: "all_completed" id: "A320000000000012" optional: false rewards: [{ id: "A320000000000212" type: "xp" xp: 30 }] tasks: [{ consume_items: false id: "A320000000000114" item: { count: 1 id: "appflux:fe_cell_housing" } type: "item" } { consume_items: false id: "A320000000000115" item: { count: 1 id: "appflux:fe_1k_cell" } type: "item" }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["A320000000000012"] dependency_requirement: "all_completed" id: "A320000000000013" optional: false rewards: [{ id: "A320000000000213" type: "xp" xp: 40 }] tasks: [{ consume_items: false id: "A320000000000116" item: { count: 1 id: "appflux:fe_16k_cell" } type: "item" } { consume_items: false id: "A320000000000117" item: { count: 1 id: "appflux:flux_accessor" } type: "item" } { consume_items: false id: "A320000000000118" item: { count: 1 id: "appflux:induction_card" } type: "item" }] x: 6.0d y: 0.0d }
-  { can_repeat: false dependencies: ["A320000000000012"] dependency_requirement: "all_completed" id: "A320000000000014" optional: true rewards: [{ id: "A320000000000214" type: "xp" xp: 25 }] tasks: [{ consume_items: false id: "A320000000000119" item: { count: 1 id: "appflux:fe_4k_portable_cell" } type: "item" }] x: 4.0d y: 2.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "a320000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "appflux:energy_processor"
+	}
+	id: "7D3CFA1514107139"
+	images: [ ]
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "451046C266B9F72C"
+			rewards: [{
+				id: "502A34AE881F2E08"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "6B279B2F1E9B186A"
+					item: { count: 1, id: "appflux:redstone_crystal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "27E988EBF525B7AF"
+					item: { count: 1, id: "appflux:charged_redstone" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "0F3C53FA56132A78"
+			rewards: [{
+				id: "41AD43399A97AF60"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "148684DA93C50856"
+					item: { count: 1, id: "appflux:printed_energy_processor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "015DBE12A613401E"
+					item: { count: 1, id: "appflux:energy_processor" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6543AEBB89EB1DF3"
+			rewards: [{
+				id: "7713233911F41C21"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "75340275E9297E8C"
+					item: { count: 1, id: "appflux:fe_cell_housing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "273BC9A324A90909"
+					item: { count: 1, id: "appflux:fe_1k_cell" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "24667F9F1A6915D5"
+			rewards: [{
+				id: "194EADB6B5012FC4"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "54CF72CF864E29C5"
+					item: { count: 1, id: "appflux:fe_16k_cell" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "31296C7DBA6E0874"
+					item: { count: 1, id: "appflux:flux_accessor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3931C1B582586BCB"
+					item: { count: 1, id: "appflux:induction_card" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "77C1F73C408A4089"
+			optional: true
+			rewards: [{
+				id: "771D7CE3D03DEE58"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "5E32802B79B309FE"
+				item: { count: 1, id: "appflux:fe_4k_portable_cell" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+	]
 }

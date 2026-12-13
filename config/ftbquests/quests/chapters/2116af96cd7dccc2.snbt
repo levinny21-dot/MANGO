@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2116af96cd7dccc2"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "minecraft:hopper"
+	}
+	id: "2116AF96CD7DCCC2"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "4ADCC6380F83A8F0"
+			optional: true
+			rewards: [{
+				id: "6C62338851013B22"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "327E04D3936D86A8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "752E767FE674D425"
+			optional: true
+			rewards: [{
+				id: "7E7D0578392D3E6E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4D8064F450EADC19"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4AB594F7C4F4B2B8"
+			optional: true
+			rewards: [{
+				id: "7FD251F1B96E51CA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "22DD10361A56B8F0"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3F4143917D60032B"
+			optional: true
+			rewards: [{
+				id: "1BABCCFA4F7127BE"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "471F3C6C1A49603C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

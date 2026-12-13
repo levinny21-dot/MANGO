@@ -1,16 +1,50 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "ea00000000000001"
- group: "C1A7D3E9B52F6408"
- icon: { id: "ad_astra:nasa_workbench" }
- id: "EA00000000000001"
- images: [ ]
- order_index: 4
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "EA00000000000010" optional: false tasks: [{ id: "EA00000000000110" type: "item" item: { id: "ad_astra:nasa_workbench" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EA00000000000010"] dependency_requirement: "all_completed" id: "EA00000000000011" optional: false tasks: [{ id: "EA00000000000111" type: "item" item: { id: "ad_astra:tier_1_rocket" count: 1 } consume_items: false }] x: 3.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EA00000000000011"] dependency_requirement: "all_completed" id: "EA00000000000012" optional: false tasks: [{ id: "EA00000000000112" type: "dimension" dimension: "ad_astra:moon" }] x: 6.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ea00000000000001"
+	group: ""
+	icon: {
+		id: "ad_astra:nasa_workbench"
+	}
+	id: "05E48F0E208D70AC"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "46BDA74981A7E3AF"
+			tasks: [{
+				consume_items: false
+				id: "1C8C24D887FA400D"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "71286E5C08143866"
+			tasks: [{
+				consume_items: false
+				id: "1D8BF2BF4A8BE386"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "14C462C287D13F17"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "4882BBCC464668DE"
+				type: "dimension"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
 }

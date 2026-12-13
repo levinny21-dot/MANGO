@@ -1,18 +1,75 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "ec00000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "modern_industrialization:bronze_boiler" }
- id: "EC00000000000001"
- images: [ ]
- order_index: 7
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "EC00000000000010" optional: false tasks: [{ id: "EC00000000000110" type: "item" item: { id: "modern_industrialization:bronze_boiler" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EC00000000000010"] dependency_requirement: "all_completed" id: "EC00000000000011" optional: false tasks: [{ id: "EC00000000000111" type: "item" item: { id: "modern_industrialization:bronze_macerator" count: 1 } consume_items: false }] x: 3.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EC00000000000011"] dependency_requirement: "all_completed" id: "EC00000000000012" optional: false tasks: [{ id: "EC00000000000112" type: "item" item: { id: "modern_industrialization:assembler" count: 1 } consume_items: false }] x: 6.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EC00000000000012"] dependency_requirement: "all_completed" id: "EC00000000000013" optional: false tasks: [{ id: "EC00000000000113" type: "item" item: { id: "modern_industrialization:electric_blast_furnace" count: 1 } consume_items: false }] x: 9.0d y: 0.0d }
-  { can_repeat: false dependencies: ["EC00000000000013"] dependency_requirement: "all_completed" id: "EC00000000000014" optional: false tasks: [{ id: "EC00000000000114" type: "item" item: { id: "modern_industrialization:processing_unit" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ec00000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "modern_industrialization:bronze_boiler"
+	}
+	id: "46EA73129D6C17D2"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "0D42F3623F8E9740"
+			tasks: [{
+				consume_items: false
+				id: "7279A50C64AFD287"
+				item: { count: 1, id: "modern_industrialization:bronze_boiler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7E3C548C2B5D2A5E"
+			tasks: [{
+				consume_items: false
+				id: "093EEFEA6A782140"
+				item: { count: 1, id: "modern_industrialization:bronze_macerator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1C765EB77DDD228A"
+			tasks: [{
+				consume_items: false
+				id: "6209512506995F56"
+				item: { count: 1, id: "modern_industrialization:assembler" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4FD06E03FA72059A"
+			tasks: [{
+				consume_items: false
+				id: "49A21C51D6957FA8"
+				item: { count: 1, id: "modern_industrialization:electric_blast_furnace" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2A7550BC526D6EDA"
+			tasks: [{
+				consume_items: false
+				id: "51FB3255800ABDF2"
+				item: { count: 1, id: "modern_industrialization:processing_unit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
 }

@@ -1,0 +1,272 @@
+{
+	chapter.13A5109F3FAB6EA0.title: "Exploração e Espaço"
+	chapter.1857D4BEF87B3527.title: "Sistemas Industriais"
+	chapter.2116AF96CD7DCCC2.title: "Produção de Recursos"
+	chapter.35BC3516990EF01A.title: "Projetos de Megabase"
+	chapter.6291DFF916F69D0A.title: "Comece por Aqui"
+	chapter.734C05EA66CBC5E2.title: "Projeto: Estrela Tecnológica"
+	chapter.98294253F9C57CA6.title: "Armazenamento e Redes"
+	chapter.B10755CE2F9B0286.title: "Energia e Reatores"
+	chapter.B9407D81B1F82144.title: "Automação Universal"
+	chapter_group.BA4774ABEF2D3DD0.title: "PROJETO FINAL"
+	chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
+	chapter_group.C1A7D3E9B52F6408.title: "OUTROS"
+	quest.13B53720C05E3C94.quest_desc: [
+		"Planeje áreas de produção, armazenamento, energia e logística. Deixe espaço para ampliar cada setor."
+	]
+	quest.13B53720C05E3C94.title: "Planejamento Industrial"
+	quest.19E1293E9449CA2E.quest_desc: [
+		"Use Flux Networks para transportar energia entre máquinas e áreas da base."
+	]
+	quest.19E1293E9449CA2E.title: "Distribuição de Energia"
+	quest.201DC6C0DB652E80.quest_desc: [
+		"Revise o catálogo do JEI novamente. Todo item elegível deve ter uma rota automática funcional; registre manualmente as exceções que não podem ser automatizadas."
+	]
+	quest.201DC6C0DB652E80.title: "Auditoria Universal"
+	quest.2D518F04F22F59E8.quest_desc: [
+		"Experimente máquinas para processamento, coleta e produção automática de recursos."
+	]
+	quest.2D518F04F22F59E8.title: "Industrial Foregoing"
+	quest.3034F8C84C956121.quest_desc: [
+		"Explore as máquinas, os processos e as cadeias de produção do Modern Industrialization. Consulte o JEI para identificar os insumos e os resultados."
+	]
+	quest.3034F8C84C956121.title: "Modern Industrialization"
+	quest.33355242B44453B1.title: "Projeto: Núcleo do Reator Estelar"
+	quest.37D5C7DF9DF0A04E.quest_desc: [
+		"Para cada item elegível, documente a fonte, as máquinas, os insumos e o destino do produto."
+	]
+	quest.37D5C7DF9DF0A04E.title: "Crie Rotas de Produção"
+	quest.3A456F832BFE658E.quest_desc: [
+		"Experimente as máquinas e os sistemas de produção do Oritech. Não existe uma ordem obrigatória para avançar."
+	]
+	quest.3A456F832BFE658E.title: "Oritech"
+	quest.3D062810A1F25A10.quest_desc: [
+		"Escolha um recurso importante e aumente sua produção para atender a várias máquinas ao mesmo tempo."
+	]
+	quest.3D062810A1F25A10.title: "Produção em Escala"
+	quest.3F4143917D60032B.quest_desc: [
+		"Identifique quais materiais podem ser produzidos continuamente e escolha um método automático para cada um."
+	]
+	quest.3F4143917D60032B.title: "Recursos Renováveis"
+	quest.4AB594F7C4F4B2B8.quest_desc: [
+		"Use Productive Trees ou outra solução do pack para manter madeira e derivados disponíveis."
+	]
+	quest.4AB594F7C4F4B2B8.title: "Produção de Madeira"
+	quest.55896E6A2A0BA3C3.quest_desc: [
+		"Experimente Refined Storage, XNet, Super Factory Manager, CC:Tweaked ou Advanced Peripherals."
+	]
+	quest.55896E6A2A0BA3C3.title: "Outras Redes e Controle"
+	quest.55FC6BF2BAD211A9.quest_desc: [
+		"Prepare equipamentos e suprimentos e explore os recursos e estruturas do Nether."
+	]
+	quest.55FC6BF2BAD211A9.title: "Expedição ao Nether"
+	quest.570222AE85F3EA42.title: "Tech Star"
+	quest.5D71FEE3357CCE22.quest_desc: [
+		"Separe os itens em fabricáveis, renováveis, obtidos por exploração, únicos, criativos/técnicos ou sem método de produção repetível."
+	]
+	quest.5D71FEE3357CCE22.title: "Classifique os Itens"
+	quest.67CB33D848C5E30B.quest_desc: [
+		"Deixe os sistemas operarem sem intervenção manual e corrija gargalos, falta de energia e falta de insumos."
+	]
+	quest.67CB33D848C5E30B.title: "Teste a Produção"
+	quest.6B91EFBF24A34527.quest_desc: [
+		"Explore ExtendedAE, AdvancedAE e os complementos instalados para ampliar a capacidade da rede."
+	]
+	quest.6B91EFBF24A34527.title: "Expanda o AE2"
+	quest.6BD3B4644B3B9D1A.title: "Projeto: Fragmento do Vazio"
+	quest.6BD5441A1F37D5CC.quest_desc: [
+		"Descubra biomas, estruturas e recursos do mundo. Use os mapas e bússolas disponíveis para registrar locais importantes."
+	]
+	quest.6BD5441A1F37D5CC.title: "Explore o Mundo"
+	quest.7AFDE2B762E8D57B.quest_desc: [
+		"Conheça conduítes, máquinas e soluções logísticas do Ender IO."
+	]
+	quest.7AFDE2B762E8D57B.title: "Ender IO"
+	quest.7B94EBACD404E256.title: "Projeto: Tech Star"
+	quest.804C4FA49FF3AD0E.quest_desc: [
+		"Explore sistemas de pressão, drones e automação pneumática."
+	]
+	quest.804C4FA49FF3AD0E.title: "PneumaticCraft"
+	quest.81CE66332EA0B089.quest_desc: [
+		"Construa um sistema autônomo capaz de coordenar máquinas, entradas, saídas e linhas de produção. Use a tecnologia que preferir."
+	]
+	quest.81CE66332EA0B089.title: "Projeto: Matriz Autônoma"
+	quest.8CAFDB466E5558C9.quest_desc: [
+		"Explore o End e identifique recursos que podem ser importantes para seus projetos."
+	]
+	quest.8CAFDB466E5558C9.title: "Expedição ao End"
+	quest.8DEA555A6B74DA2A.quest_desc: [
+		"Use medidores e ferramentas de monitoramento para entender o consumo da sua fábrica."
+	]
+	quest.8DEA555A6B74DA2A.title: "Monitoramento Energético"
+	quest.9A164751DD63695D.quest_desc: [
+		"Desenvolva uma rede de armazenamento e processamento avançada. Use os sistemas que preferir e consulte o JEI para planejar a contenção da singularidade."
+	]
+	quest.9A164751DD63695D.title: "Projeto: Singularidade Quântica"
+	quest.A6682E2EAD90C5DD.quest_desc: [
+		"Use Productive Bees para criar uma fonte renovável de materiais. Consulte o JEI para conferir as espécies e os recursos disponíveis."
+	]
+	quest.A6682E2EAD90C5DD.title: "Abelhas Produtivas"
+	quest.AA47311D88201145.quest_desc: [
+		"Use o JEI como referência. Registre os IDs dos itens do pack e revise cada categoria. Esta é uma etapa manual: o livro não consegue inferir sozinho se uma máquina está automatizada."
+	]
+	quest.AA47311D88201145.title: "Mapeie o Catálogo do JEI"
+	quest.AB9C003E5ACA2CE4.quest_desc: [
+		"Desenvolva os equipamentos e sistemas necessários para explorar os destinos do Ad Astra."
+	]
+	quest.AB9C003E5ACA2CE4.title: "Programa Espacial"
+	quest.B181801CECE63A02.quest_desc: [
+		"Use Pipez, XNet, Modular Routers ou Super Factory Manager para mover itens entre etapas."
+	]
+	quest.B181801CECE63A02.title: "Logística de Itens"
+	quest.B32C6F10D38E1098.quest_desc: [
+		"Use o Akashic Tome para reunir e consultar os livros de instruções compatíveis dos seus mods."
+	]
+	quest.B32C6F10D38E1098.title: "Organize os Manuais"
+	quest.C3465BF77DB7E58E.quest_desc: [
+		"Conecte as saídas das linhas de produção ao armazenamento ou ao sistema central escolhido."
+	]
+	quest.C3465BF77DB7E58E.title: "Integre as Fábricas"
+	quest.CB4F7E3211045D63.quest_desc: [
+		"Experimente os geradores e dispositivos de armazenamento do Powah."
+	]
+	quest.CB4F7E3211045D63.title: "Geração de Energia"
+	quest.CFFE985DC54FEC52.quest_desc: [
+		"Conclua a auditoria do catálogo do JEI e reúna os registros de produção. O resultado será uma Estrela Morta: um núcleo sem energia, pronto para receber os outros componentes."
+	]
+	quest.CFFE985DC54FEC52.title: "Projeto: Estrela Morta"
+	quest.DB524DB1FC7D953A.quest_desc: [
+		"Explore Productive Farming e os sistemas agrícolas instalados."
+	]
+	quest.DB524DB1FC7D953A.title: "Agricultura Automatizada"
+	quest.E4429D7A6A4A4457.quest_desc: [
+		"Use o JEI para pesquisar itens, visualizar receitas e descobrir quais máquinas ou estações produzem cada resultado."
+	]
+	quest.E4429D7A6A4A4457.title: "Conheça o JEI"
+	quest.E6169576A0FC9787.quest_desc: [
+		"Monte uma rede ME e aprenda a armazenar, acessar e organizar itens."
+	]
+	quest.E6169576A0FC9787.title: "Rede Applied Energistics 2"
+	quest.EA97EAB0DF4A9F11.quest_desc: [
+		"Explore os reatores disponíveis no modpack. Compare custos, combustível, controle e produção antes de escolher um projeto."
+	]
+	quest.EA97EAB0DF4A9F11.title: "Engenharia de Reatores"
+	quest.F1C17BD0A987349A.quest_desc: [
+		"Monte uma área de trabalho com espaço para máquinas, armazenamento e expansão."
+	]
+	quest.F1C17BD0A987349A.title: "Prepare sua Oficina"
+	quest.F45041CB2CD067D8.quest_desc: [
+		"Configure padrões e máquinas para produzir itens automaticamente pela rede."
+	]
+	quest.F45041CB2CD067D8.title: "Autocrafting"
+	quest.F8A518FE6E1F9A66.quest_desc: [
+		"Este livro é apenas um guia. Você pode ignorar qualquer missão comum e usar os mods na ordem que preferir."
+	]
+	quest.F8A518FE6E1F9A66.title: "Jogue do seu Jeito"
+	quest.F8BBA72DE8147672.quest_desc: [
+		"Monitore gargalos, energia, armazenamento e disponibilidade de insumos da megabase."
+	]
+	quest.F8BBA72DE8147672.title: "Manutenção e Monitoramento"
+	task.0F9A192954948052.title: "Montei ou testei uma máquina do Oritech."
+	task.12326F2CDC39DE90.title: "Tenha a Tech Star no inventário."
+	task.174D7D0F99F6AA92.title: "Minha rede AE2 está funcionando."
+	task.21AA9ECCFC34A9B1.title: "Explorei e marquei locais úteis no mundo."
+	task.290EE4587CDDE16A.title: "Confirme que os cinco artefatos e a Auditoria Universal foram concluídos."
+	task.2D6486B52541C657.title: "Testei uma solução alternativa de rede ou controle."
+	task.30A747B33896A279.title: "Construí ou testei um sistema de reator."
+	task.3C3CC2434DE945E2.title: "Completei uma expedição espacial do Ad Astra."
+	task.47BC188D594F9065.title: "Testei ao menos um recurso de expansão do AE2."
+	task.4D8064F450EADC19.title: "Automatizei ao menos uma colheita."
+	task.505D4D1C4A5D4FEF.title: "Organizei o layout da minha fábrica."
+	task.52A831136F0BBA25.title: "Configurei uma fonte de energia do Powah."
+	task.7159815508D636FD.title: "Configurei um sistema do PneumaticCraft."
+	task.756E5D0F83DE1A2F.title: "Minha oficina inicial está pronta."
+	task.769676663103AB8A.title: "Mapeei os itens e os IDs exibidos no JEI."
+	task.7834A05EA012E4C5.title: "Tenho uma linha de produção em escala."
+	task.80C5F95443990288.title: "Testei as linhas sem intervenção manual e corrigi falhas."
+	task.8548DE73FECACD3C.title: "Já organizei ou consultei os manuais disponíveis."
+	task.8806CEED5E654F9B.title: "Explorei o Nether e registrei seus recursos úteis."
+	task.89DCB3311B3018E3.title: "Já sei pesquisar itens e abrir receitas no JEI."
+	task.8C7BF07B3EFCBBC3.title: "Concluí um autocrafting funcional."
+	task.8DAC96998471171C.title: "Classifiquei os itens do catálogo."
+	task.90AAAA7D28E9BA01.title: "Confirmei que a Auditoria Universal foi concluída."
+	task.95C7308483FCADC3.title: "Tenho uma fonte renovável de madeira."
+	task.9D95718E4BDD7F0B.title: "Testei uma máquina ou conduíte do Ender IO."
+	task.9DCD6C915B4A81B4.title: "Documentei minhas principais fontes renováveis."
+	task.9F8A88F9A8D8BF07.title: "Confirme que sua cadeia automática está produzindo e encaminhando itens."
+	task.AF28A2569AFAABB8.title: "Tenho uma produção funcional com Productive Bees."
+	task.B2CBC3B329FE9FAC.title: "Entendi que as missões comuns são opcionais."
+	task.B32363598067660B.title: "Confirme que seu sistema avançado de armazenamento ou processamento está funcional."
+	task.BCDE1DDAFA683F39.title: "Revisei e corrigi um gargalo da fábrica."
+	task.C3CF7DA24E603998.title: "Confirme que sua linha industrial está funcionando."
+	task.CE440238EFDA75C2.title: "Integrei as linhas automáticas ao armazenamento."
+	task.D170E36630AAA339.title: "Concluí a auditoria de todos os itens elegíveis do catálogo."
+	task.D66FAA8F3127995A.title: "Verifiquei a produção e o consumo de energia da base."
+	task.E8CE25642EFF364B.title: "Conectei duas ou mais etapas de produção."
+	task.EE134A3652CA741E.title: "Configurei uma máquina do Industrial Foregoing."
+	task.F1C5904D172D5AD4.title: "Conectei máquinas usando uma rede de energia."
+	task.F1C9800186D7962D.title: "Documentei rotas de produção para os itens elegíveis."
+	task.FC42DA8059EA40F8.title: "Explorei o End."
+	task.FC9E84F4847D61A8.title: "Explorei uma cadeia de máquinas do Modern Industrialization."
+	task.FE8B49CD0B4A3D7F.title: "Confirme que sua infraestrutura de energia está funcional."
+
+  chapter.E100000000000001.title: "Progressão Industrial"
+  chapter.E200000000000001.title: "Desafios e Chefes"
+  quest.E100000000000010.title: "Liga Infundida"
+  quest.E100000000000010.quest_desc: ["Fabrique quatro Ligas Infundidas. Esta liga é a base da cadeia de fabricação tecnológica do MAMAO."]
+  quest.E100000000000011.title: "Núcleo de Máquina"
+  quest.E100000000000011.quest_desc: ["Construa o primeiro núcleo de máquina do Oritech para iniciar a montagem industrial."]
+  quest.E100000000000012.title: "Montagem Industrial"
+  quest.E100000000000012.quest_desc: ["Fabrique um Assembler do Oritech. A partir daqui, sua linha de produção começa a ganhar forma."]
+  quest.E100000000000013.title: "Unidade de Processamento"
+  quest.E100000000000013.quest_desc: ["Produza uma unidade de processamento para avançar para componentes eletrônicos mais complexos."]
+  quest.E100000000000014.title: "Forja Atômica"
+  quest.E100000000000014.quest_desc: ["Construa a Forja Atômica do Oritech. Ela representa um salto importante na infraestrutura industrial."]
+  quest.E100000000000015.title: "Controlador da Rede ME"
+  quest.E100000000000015.quest_desc: ["Monte o controlador do Applied Energistics 2 e estabeleça o núcleo da sua rede de armazenamento."]
+  quest.E100000000000016.title: "Montagem Molecular"
+  quest.E100000000000016.quest_desc: ["Fabrique uma Molecular Assembler para começar a automatizar receitas pela rede ME."]
+  quest.E100000000000017.title: "Singularidade de Dados"
+  quest.E100000000000017.quest_desc: ["Produza uma Singularidade do AE2. A cadeia tecnológica básica está concluída."]
+  quest.E200000000000010.title: "O Silêncio das Profundezas"
+  quest.E200000000000010.quest_desc: ["Derrote o Warden em uma Cidade Ancestral. A recompensa é alta porque essa luta exige preparo e coragem."]
+  quest.E200000000000011.title: "O Wither"
+  quest.E200000000000011.quest_desc: ["Convoque e derrote o Wither. Prepare uma arena segura antes de iniciar a batalha."]
+  quest.E200000000000012.title: "O Dragão do Fim"
+  quest.E200000000000012.quest_desc: ["Derrote o Ender Dragon e conquiste o portal de saída do End."]
+  quest.E200000000000013.title: "A Criatura Despedaçada"
+  quest.E200000000000013.quest_desc: ["Encontre e derrote o Shattered nas profundezas do Deeper and Darker."]
+  quest.E200000000000014.title: "Centípede Sculk"
+  quest.E200000000000014.quest_desc: ["Enfrente o Sculk Centipede e sobreviva ao perigo do mundo profundo."]
+  quest.E200000000000015.title: "Guardião Dracônico"
+  quest.E200000000000015.quest_desc: ["Derrote o Draconic Guardian. Este é um dos maiores desafios tecnológicos do modpack."]
+  quest.E200000000000018.title: "Guardião Ancião"
+  quest.E200000000000018.quest_desc: ["Derrote um Elder Guardian em um monumento oceânico."]
+  task.E100000000000110.title: "Tenha quatro Ligas Infundidas no inventário."
+  task.E100000000000111.title: "Tenha um Núcleo de Máquina I no inventário."
+  task.E100000000000112.title: "Tenha um Assembler do Oritech no inventário."
+  task.E100000000000113.title: "Tenha uma Unidade de Processamento no inventário."
+  task.E100000000000114.title: "Tenha uma Forja Atômica no inventário."
+  task.E100000000000115.title: "Tenha um Controlador ME no inventário."
+  task.E100000000000116.title: "Tenha uma Molecular Assembler no inventário."
+  task.E100000000000117.title: "Tenha uma Singularidade do AE2 no inventário."
+  task.E200000000000110.title: "Derrote o Warden."
+  task.E200000000000111.title: "Derrote o Wither."
+  task.E200000000000112.title: "Derrote o Ender Dragon."
+  task.E200000000000113.title: "Derrote o Shattered."
+  task.E200000000000114.title: "Derrote o Sculk Centipede."
+  task.E200000000000115.title: "Derrote o Draconic Guardian."
+  task.E200000000000118.title: "Derrote um Elder Guardian."
+  quest.69C8789B850D482D.quest_desc: ["Fabrique o Núcleo do Reator Estelar com os componentes industriais do Oritech."]
+  quest.563104A571D6DA3B.quest_desc: ["Construa a Matriz Autônoma combinando processamento industrial e automação do AE2."]
+  quest.6ABDA458BAF4AA3F.quest_desc: ["Depois da Auditoria Universal, fabrique a Estrela Morta: o último componente necessário para a Tech Star."]
+  task.3C26D71B1B6CB3B3.title: "Tenha o Núcleo do Reator Estelar no inventário."
+  task.384C2E4608AD84E9.title: "Tenha a Singularidade Quântica no inventário."
+  task.155147F3A19843F7.title: "Tenha a Matriz Autônoma no inventário."
+  task.15100B86ECBD7806.title: "Tenha o Fragmento do Vazio no inventário."
+  task.200202134B98B4FB.title: "Tenha a Estrela Morta no inventário."
+  quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
+  quest.570222AE85F3EA42.quest_desc: ["Fabrique a Tech Star usando os cinco componentes e o projeto final. A tarefa apenas registra a conquista: o item não será consumido."]
+  quest.6BD3B4644B3B9D1A.quest_desc: ["Crie um Fragmento do Vazio com materiais encontrados nas profundezas e energia concentrada."]
+  quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes fabricados e conclua esta etapa para receber o projeto da Tech Star. A receita final exige os cinco componentes e este projeto."]
+}

@@ -1,15 +1,91 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "e500000000000001"
- group: "C1A7D3E9B52F6408"
- icon: { id: "deeperdarker:heart_of_the_deep" }
- id: "E500000000000001"
- images: [ ]
- order_index: 3
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E500000000000010" optional: true rewards: [{ id: "E500000000000210" item: { count: 16 id: "minecraft:diamond" } type: "item" } { id: "E500000000000211" item: { count: 24 id: "minecraft:gold_ingot" } type: "item" } { id: "E500000000000212" type: "xp" xp: 60 }] tasks: [{ entity: "deeperdarker:shattered" id: "E500000000000110" type: "kill" value: 1L }] x: 0.0d y: 0.0d }
-  { can_repeat: false id: "E500000000000011" optional: true rewards: [{ id: "E500000000000213" item: { count: 20 id: "minecraft:diamond" } type: "item" } { id: "E500000000000214" item: { count: 16 id: "minecraft:emerald" } type: "item" } { id: "E500000000000215" type: "xp" xp: 80 }] tasks: [{ entity: "deeperdarker:sculk_centipede" id: "E500000000000111" type: "kill" value: 1L }] x: 3.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "e500000000000001"
+	group: ""
+	icon: {
+		id: "deeperdarker:heart_of_the_deep"
+	}
+	id: "7C42D138450D39CC"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "256F61857FBCC10D"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6F12DFF5BE1E2BB4"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 24
+					id: "0130FE5BCACEEB94"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "284A22917D46ADCE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				entity: "deeperdarker:shattered"
+				id: "7BEAD150B8307341"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "145FD23D2CB57F7C"
+			optional: true
+			rewards: [
+				{
+					count: 20
+					id: "65334E78C3F18B7B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "75328EE13A922469"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "525D2CE8A67E9522"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				entity: "deeperdarker:sculk_centipede"
+				id: "4E8009CF0C96AA9C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
 }

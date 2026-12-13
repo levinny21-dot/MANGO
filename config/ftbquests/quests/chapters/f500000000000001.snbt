@@ -1,27 +1,115 @@
 {
- default_hide_dependency_lines: false
- default_quest_shape: "circle"
- filename: "f500000000000001"
- group: "71E988C2D8F7E2AC"
- icon: { id: "bigreactors:basic_reactorcontroller" }
- id: "F500000000000001"
- images: [ ]
- order_index: 20
- quest_links: [ ]
- quests: [
-  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "F500000000000010" optional: false tasks: [{ id: "F500000000000110" type: "item" item: { id: "bigreactors:yellorium_ingot" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F500000000000010"] dependency_requirement: "all_completed" id: "F500000000000011" optional: false tasks: [{ id: "F500000000000111" type: "item" item: { id: "bigreactors:basic_reactorcontroller" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F500000000000011"] dependency_requirement: "all_completed" id: "F500000000000012" optional: false tasks: [
-    { id: "F500000000000112" type: "item" item: { id: "bigreactors:basic_reactorcasing" count: 1 } consume_items: false }
-    { id: "F500000000000113" type: "item" item: { id: "bigreactors:basic_reactorglass" count: 1 } consume_items: false }
-    { id: "F500000000000114" type: "item" item: { id: "bigreactors:basic_reactorfuelrod" count: 1 } consume_items: false }
-  ] x: 8.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F500000000000012"] dependency_requirement: "all_completed" id: "F500000000000013" optional: false tasks: [{ id: "F500000000000115" type: "item" item: { id: "bigreactors:basic_reactorpowertapfe_active" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F500000000000013"] dependency_requirement: "all_completed" id: "F500000000000014" optional: false tasks: [{ id: "F500000000000116" type: "item" item: { id: "bigreactors:basic_turbinecontroller" count: 1 } consume_items: false }] x: 16.0d y: 0.0d }
-  { can_repeat: false dependencies: ["F500000000000014"] dependency_requirement: "all_completed" id: "F500000000000015" optional: false tasks: [
-    { id: "F500000000000117" type: "item" item: { id: "bigreactors:basic_turbinerotorbearing" count: 1 } consume_items: false }
-    { id: "F500000000000118" type: "item" item: { id: "bigreactors:basic_turbinerotorshaft" count: 1 } consume_items: false }
-    { id: "F500000000000119" type: "item" item: { id: "bigreactors:basic_turbinerotorblade" count: 1 } consume_items: false }
-  ] x: 20.0d y: 0.0d }
- ]
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "f500000000000001"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "bigreactors:basic_reactorcontroller"
+	}
+	id: "35CC48BF747C1872"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "337DE58D76318620"
+			tasks: [{
+				consume_items: false
+				id: "3E0843C9AB3B210B"
+				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3E7982A5F43BBEF3"
+			tasks: [{
+				consume_items: false
+				id: "378157FCF5273764"
+				item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "53243910DD1A493C"
+			tasks: [
+				{
+					consume_items: false
+					id: "095255D0BD8837CD"
+					item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "468E8B371CECF61A"
+					item: { count: 1, id: "bigreactors:basic_reactorglass" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4F26A3CABCE2D016"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "31C68F3B08080051"
+			tasks: [{
+				consume_items: false
+				id: "197779F2A133AC55"
+				item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_active" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1F1C7A25B833AFA4"
+			tasks: [{
+				consume_items: false
+				id: "27219B4E69C0E1EE"
+				item: { count: 1, id: "bigreactors:basic_turbinecontroller" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "788033C454F8A25D"
+			tasks: [
+				{
+					consume_items: false
+					id: "42FBA4697EEECC74"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2AB2F980CFC7ECD2"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "594048313B7CED75"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+	]
 }

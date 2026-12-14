@@ -217,8 +217,8 @@ file = "config/ftbquests/quests/lang/pt_br.snbt"
 hash = "0c9832f0976b6ca9bb2116b16a65f095e0f41f3fd3e6b91c6036c10c1db1fabb"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/test.snbt"
-hash = "d85b8bd2012ceaee6e92d90985e05943d3dde6a80d46363ab115d4e51c38e2fa"
+file = "config/ftbquests/quests/reward_tables/FIX.snbt"
+hash = "7c329c08b41365dccd006e73647cd5c464d00cce0396b6fe617c3d51c71b6273"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/pt_br.json"

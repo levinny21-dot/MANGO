@@ -98,7 +98,7 @@ hash = "fc65b599e9ff8c34935945436fd57ed8d33c5d4e4d0164affca479bca5fcf693"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/Bosses.snbt"
-hash = "1d76af255c998fc2846106a5e9ad6a510699ebd9965f5d315816aa66c0fa5dce"
+hash = "be3a96eebd3c1be9e9dda94b6e935f9af6de955a0e9a34da62395b8770ab473f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/Draconic evolution.snbt"
@@ -130,7 +130,7 @@ hash = "de65d5049a8bfafe6929f360a749b524e4b60cb5221b0dcfb3c2def5ae7e8a1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "39fc8ea8fc8b4fb6fbb18591ada794eb0b3a411ba9e71d73d2ccd87aa50b7356"
+hash = "b0ceb8a73dc7803be5402a6f1303a31b461a644373d2fa740baeaaad0913bbdb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/biggerreactors.snbt"
@@ -182,11 +182,11 @@ hash = "2f7ec2b9be37ff2c874177a89f4a7607f94c0a7efa91bbf96be5962dac5bdbc8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "f37987dde90b97355e63fc7be56d68d3b5471e5bdf840c07eb8ee33534a538a6"
+hash = "2ef2b3c433143490c41a05a16122b7d366b921f4a8f968e0ff0cf0f9af1f2616"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
-hash = "512aeccc640808867320ec94610ef1d953cd14ce77aec8bcab256a3f523c2dce"
+hash = "459b355541760c319e26dbf805dd3ddb63dc55e9be5185672a8741ab0c33ec08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/rftoolsbuilder.snbt"

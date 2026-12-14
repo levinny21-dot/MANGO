@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "xnet"
+	group: "cabos"
+	icon: {
+		id: "xnet:controller"
+	}
+	id: "1816BC1A68FE40A4"
+	images: [ ]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "10FFC0A9D37DE1AC"
+			tasks: [{
+				consume_items: false
+				id: "3A375E37B4BD72E4"
+				item: { count: 1, id: "xnet:controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "76A27770A1969397"
+			tasks: [{
+				consume_items: false
+				id: "4F9F414AB82F26D6"
+				item: { count: 1, id: "xnet:netcable_red" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1BDA4E5C531498DB"
+			tasks: [{
+				consume_items: false
+				id: "6A1086D4E005FDBF"
+				item: { count: 1, id: "xnet:connector_red" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "5CFD2E15DF83AB0F"
+			tasks: [{
+				consume_items: false
+				id: "5B2B715AB26380B3"
+				item: { count: 1, id: "xnet:router" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "340996D96197EE3D"
+			tasks: [{
+				consume_items: false
+				id: "442C9A1DC404EED4"
+				item: { count: 1, id: "xnet:wireless_router" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

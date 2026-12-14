@@ -1,0 +1,2992 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "ae2"
+	group: ""
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "1000000000007400"
+	images: [ ]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1000000000007402"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:sky_stone_block"
+			}
+			id: "1000000000007401"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009001"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009002"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009003"
+				item: { count: 1, id: "ae2:sky_stone_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007414"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:meteorite_compass"
+			}
+			id: "1000000000007402"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009004"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009006"
+				item: { count: 1, id: "ae2:meteorite_compass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000007401"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "1000000000007403"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009007"
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009008"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009009"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:charger"
+			}
+			id: "1000000000007404"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009010"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009011"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009012"
+				item: { count: 1, id: "ae2:charger" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007403"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:charged_certus_quartz_crystal"
+			}
+			id: "1000000000007405"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009013"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009014"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009015"
+				item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000007405"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_crystal"
+			}
+			id: "1000000000007406"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009016"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009017"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009018"
+				item: { count: 1, id: "ae2:fluix_crystal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000007401"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:silicon_press"
+			}
+			id: "1000000000007407"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009019"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009020"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2000000000009021"
+					item: { count: 1, id: "ae2:silicon_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000009022"
+					item: { count: 1, id: "ae2:logic_processor_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000009023"
+					item: { count: 1, id: "ae2:calculation_processor_press" }
+					type: "item"
+				}
+				{
+					id: "2000000000009024"
+					item: { count: 1, id: "ae2:engineering_processor_press" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007407"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:inscriber"
+			}
+			id: "1000000000007408"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009025"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009026"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009027"
+				item: { count: 1, id: "ae2:inscriber" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007408"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:silicon"
+			}
+			id: "1000000000007409"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009028"
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009029"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009030"
+				item: { count: 1, id: "ae2:silicon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007409"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:printed_silicon"
+			}
+			id: "1000000000007410"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009031"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009032"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009033"
+				item: { count: 1, id: "ae2:printed_silicon" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007410"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:logic_processor"
+			}
+			id: "1000000000007411"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009034"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009035"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009036"
+				item: { count: 1, id: "ae2:logic_processor" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007411"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:calculation_processor"
+			}
+			id: "1000000000007412"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009037"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009038"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009039"
+				item: { count: 1, id: "ae2:calculation_processor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007412"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:engineering_processor"
+			}
+			id: "1000000000007413"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009040"
+					item: {
+						count: 1
+						id: "ae2:ender_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009041"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009042"
+				item: { count: 1, id: "ae2:engineering_processor" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000007404"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crank"
+			}
+			id: "1000000000007414"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009043"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009044"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009045"
+				item: { count: 1, id: "ae2:crank" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007404"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:vibration_chamber"
+			}
+			id: "1000000000007415"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009046"
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009047"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009048"
+				item: { count: 1, id: "ae2:vibration_chamber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007415"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:energy_acceptor"
+			}
+			id: "1000000000007416"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009049"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009050"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009051"
+				item: { count: 1, id: "ae2:energy_acceptor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007416"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:energy_cell"
+			}
+			id: "1000000000007417"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009052"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009053"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009054"
+				item: { count: 1, id: "ae2:energy_cell" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007417"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:dense_energy_cell"
+			}
+			id: "1000000000007418"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009055"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009056"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009057"
+				item: { count: 1, id: "ae2:dense_energy_cell" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007418"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crystal_resonance_generator"
+			}
+			id: "1000000000007419"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009058"
+					item: {
+						count: 1
+						id: "ae2:ender_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009059"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009060"
+				item: { count: 1, id: "ae2:crystal_resonance_generator" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000007406"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_glass_cable"
+			}
+			id: "1000000000007420"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009061"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009062"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009063"
+				item: { count: 1, id: "ae2:fluix_glass_cable" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007420"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_covered_cable"
+			}
+			id: "1000000000007421"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009064"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2000000000009066"
+				item: { count: 1, id: "ae2:fluix_covered_cable" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007421"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_smart_cable"
+			}
+			id: "1000000000007422"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009067"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009068"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009069"
+				item: { count: 1, id: "ae2:fluix_smart_cable" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007422"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_covered_dense_cable"
+			}
+			id: "1000000000007423"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009070"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009071"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009072"
+				item: { count: 1, id: "ae2:fluix_covered_dense_cable" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007423"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluix_smart_dense_cable"
+			}
+			id: "1000000000007424"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009073"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009074"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009075"
+				item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1000000000007413"
+				"1000000000007422"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:controller"
+			}
+			id: "1000000000007425"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009076"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009077"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009078"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007425"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "1000000000007426"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009079"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009080"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009081"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000007411"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:chest"
+			}
+			id: "1000000000007427"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009082"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009083"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009084"
+				item: { count: 1, id: "ae2:chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007422"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:drive"
+			}
+			id: "1000000000007428"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009085"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009086"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009087"
+				item: { count: 1, id: "ae2:drive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007411"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_component_1k"
+			}
+			id: "1000000000007429"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009088"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009089"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009090"
+				item: { count: 1, id: "ae2:cell_component_1k" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007429"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:item_cell_housing"
+			}
+			id: "1000000000007430"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009091"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009092"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009093"
+				item: { count: 1, id: "ae2:item_cell_housing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007430"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:item_storage_cell_1k"
+			}
+			id: "1000000000007431"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009094"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009095"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009096"
+				item: { count: 1, id: "ae2:item_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1000000000007412"
+				"1000000000007429"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_component_4k"
+			}
+			id: "1000000000007432"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009097"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009098"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009099"
+				item: { count: 1, id: "ae2:cell_component_4k" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007432"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_component_16k"
+			}
+			id: "1000000000007433"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009100"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009101"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009102"
+				item: { count: 1, id: "ae2:cell_component_16k" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007433"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_component_64k"
+			}
+			id: "1000000000007434"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009103"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009104"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009105"
+				item: { count: 1, id: "ae2:cell_component_64k" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007434"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_component_256k"
+			}
+			id: "1000000000007435"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009106"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009107"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009108"
+				item: { count: 1, id: "ae2:cell_component_256k" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007431"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fluid_storage_cell_1k"
+			}
+			id: "1000000000007436"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009109"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009110"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009111"
+				item: { count: 1, id: "ae2:fluid_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1000000000007422"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:terminal"
+			}
+			id: "1000000000007437"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009112"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009113"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009114"
+				item: { count: 1, id: "ae2:terminal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007437"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_terminal"
+			}
+			id: "1000000000007438"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009115"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009116"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009117"
+				item: { count: 1, id: "ae2:crafting_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007438"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:pattern_encoding_terminal"
+			}
+			id: "1000000000007439"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009118"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009119"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009120"
+				item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007439"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:pattern_access_terminal"
+			}
+			id: "1000000000007440"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009121"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009122"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009123"
+				item: { count: 1, id: "ae2:pattern_access_terminal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007437"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:storage_bus"
+			}
+			id: "1000000000007441"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009124"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009125"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009126"
+				item: { count: 1, id: "ae2:storage_bus" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007441"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:import_bus"
+			}
+			id: "1000000000007442"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009127"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009128"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009129"
+				item: { count: 1, id: "ae2:import_bus" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007442"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:export_bus"
+			}
+			id: "1000000000007443"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009130"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009131"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009132"
+				item: { count: 1, id: "ae2:export_bus" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007443"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:level_emitter"
+			}
+			id: "1000000000007444"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009133"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009134"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009135"
+				item: { count: 1, id: "ae2:level_emitter" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000007412"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:capacity_card"
+			}
+			id: "1000000000007445"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009136"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009137"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009138"
+				item: { count: 1, id: "ae2:capacity_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007445"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:speed_card"
+			}
+			id: "1000000000007446"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009139"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009140"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009141"
+				item: { count: 1, id: "ae2:speed_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007446"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:redstone_card"
+			}
+			id: "1000000000007447"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009142"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009143"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009144"
+				item: { count: 1, id: "ae2:redstone_card" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007445"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:fuzzy_card"
+			}
+			id: "1000000000007448"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009145"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009146"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009147"
+				item: { count: 1, id: "ae2:fuzzy_card" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007448"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:inverter_card"
+			}
+			id: "1000000000007449"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009148"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009149"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009150"
+				item: { count: 1, id: "ae2:inverter_card" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007446"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_card"
+			}
+			id: "1000000000007450"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009151"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009152"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009153"
+				item: { count: 1, id: "ae2:crafting_card" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007449"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:energy_card"
+			}
+			id: "1000000000007451"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009154"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009155"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009156"
+				item: { count: 1, id: "ae2:energy_card" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000007437"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:interface"
+			}
+			id: "1000000000007452"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009157"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009158"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009159"
+				item: { count: 1, id: "ae2:interface" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007452"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:pattern_provider"
+			}
+			id: "1000000000007453"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009160"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009161"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009162"
+				item: { count: 1, id: "ae2:pattern_provider" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007411"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:blank_pattern"
+			}
+			id: "1000000000007454"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009163"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009164"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009165"
+				item: { count: 1, id: "ae2:blank_pattern" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"1000000000007454"
+				"1000000000007439"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_pattern"
+			}
+			id: "1000000000007455"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009166"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009167"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009168"
+				item: { count: 1, id: "ae2:crafting_pattern" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007455"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:processing_pattern"
+			}
+			id: "1000000000007456"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009169"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009170"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009171"
+				item: { count: 1, id: "ae2:processing_pattern" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"1000000000007452"
+				"1000000000007412"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:molecular_assembler"
+			}
+			id: "1000000000007457"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009172"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009173"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009174"
+				item: { count: 1, id: "ae2:molecular_assembler" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007412"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_unit"
+			}
+			id: "1000000000007458"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009175"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009176"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009177"
+				item: { count: 1, id: "ae2:crafting_unit" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007458"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:1k_crafting_storage"
+			}
+			id: "1000000000007459"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009178"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009179"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009180"
+				item: { count: 1, id: "ae2:1k_crafting_storage" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007458"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_accelerator"
+			}
+			id: "1000000000007460"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009181"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009182"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009183"
+				item: { count: 1, id: "ae2:crafting_accelerator" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007458"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:crafting_monitor"
+			}
+			id: "1000000000007461"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009184"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009185"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009186"
+				item: { count: 1, id: "ae2:crafting_monitor" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1000000000007437"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:wireless_access_point"
+			}
+			id: "1000000000007462"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009187"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009188"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009189"
+				item: { count: 1, id: "ae2:wireless_access_point" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007462"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:wireless_terminal"
+			}
+			id: "1000000000007463"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009190"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009191"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009192"
+				item: { count: 1, id: "ae2:wireless_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007462"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:wireless_booster"
+			}
+			id: "1000000000007464"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009193"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009194"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009195"
+				item: { count: 1, id: "ae2:wireless_booster" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007413"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:me_p2p_tunnel"
+			}
+			id: "1000000000007465"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009196"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009197"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009198"
+				item: { count: 1, id: "ae2:me_p2p_tunnel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007413"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:annihilation_plane"
+			}
+			id: "1000000000007466"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009199"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009200"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009201"
+				item: { count: 1, id: "ae2:annihilation_plane" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007413"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:formation_plane"
+			}
+			id: "1000000000007467"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009202"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009203"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009204"
+				item: { count: 1, id: "ae2:formation_plane" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007420"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:network_tool"
+			}
+			id: "1000000000007469"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009208"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009209"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009210"
+				item: { count: 1, id: "ae2:network_tool" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007441"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:memory_card"
+			}
+			id: "1000000000007470"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009211"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009212"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009213"
+				item: { count: 1, id: "ae2:memory_card" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1000000000007425"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_cell_component_2"
+			}
+			id: "1000000000007471"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009214"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009215"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009216"
+				item: { count: 1, id: "ae2:spatial_cell_component_2" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007471"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_storage_cell_2"
+			}
+			id: "1000000000007472"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009217"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009218"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009219"
+				item: { count: 1, id: "ae2:spatial_storage_cell_2" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007471"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_io_port"
+			}
+			id: "1000000000007473"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009220"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009221"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009222"
+				item: { count: 1, id: "ae2:spatial_io_port" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007473"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_pylon"
+			}
+			id: "1000000000007474"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009223"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009224"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009225"
+				item: { count: 1, id: "ae2:spatial_pylon" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007513"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:singularity"
+			}
+			id: "1000000000007475"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009226"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009227"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009228"
+				item: { count: 1, id: "ae2:singularity" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007475"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:quantum_ring"
+			}
+			id: "1000000000007476"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009229"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009230"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009231"
+				item: { count: 1, id: "ae2:quantum_ring" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1000000000007476"
+				"1000000000007516"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:quantum_link"
+			}
+			id: "1000000000007477"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009232"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009233"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [{
+				id: "2000000000009234"
+				item: { count: 1, id: "ae2:quantum_link" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1000000000007420"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:quartz_fiber"
+			}
+			id: "1000000000007501"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009301"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009302"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009303"
+				item: { count: 1, id: "ae2:quartz_fiber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007422"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:toggle_bus"
+			}
+			id: "1000000000007502"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009304"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009305"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009306"
+				item: { count: 1, id: "ae2:toggle_bus" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007421"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:color_applicator"
+			}
+			id: "1000000000007503"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009307"
+					item: {
+						count: 1
+						id: "ae2:ender_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009308"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				id: "2000000000009309"
+				item: { count: 1, id: "ae2:color_applicator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007403"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:growth_accelerator"
+			}
+			id: "1000000000007504"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009310"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009311"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009312"
+				item: { count: 1, id: "ae2:growth_accelerator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007405"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:charged_staff"
+			}
+			id: "1000000000007505"
+			rewards: [
+				{
+					count: 16
+					id: "2000000000009313"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009314"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009315"
+				item: { count: 1, id: "ae2:charged_staff" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007405"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:entropy_manipulator"
+			}
+			id: "1000000000007506"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009316"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009317"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009318"
+				item: { count: 1, id: "ae2:entropy_manipulator" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007463"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:wireless_crafting_terminal"
+			}
+			id: "1000000000007507"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009319"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009320"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009321"
+				item: { count: 1, id: "ae2:wireless_crafting_terminal" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007431"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:void_card"
+			}
+			id: "1000000000007508"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009322"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009323"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009324"
+				item: { count: 1, id: "ae2:void_card" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007443"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:equal_distribution_card"
+			}
+			id: "1000000000007509"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009325"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009326"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009327"
+				item: { count: 1, id: "ae2:equal_distribution_card" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000007431"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:cell_workbench"
+			}
+			id: "1000000000007510"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009328"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009329"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009330"
+				item: { count: 1, id: "ae2:cell_workbench" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007428"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:io_port"
+			}
+			id: "1000000000007511"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009331"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009332"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009333"
+				item: { count: 1, id: "ae2:io_port" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007431"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:portable_item_cell_1k"
+			}
+			id: "1000000000007512"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009334"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009335"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009336"
+				item: { count: 1, id: "ae2:portable_item_cell_1k" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007413"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:condenser"
+			}
+			id: "1000000000007513"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009337"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009338"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009339"
+				item: { count: 1, id: "ae2:condenser" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007513"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:matter_ball"
+			}
+			id: "1000000000007514"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009340"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009341"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				id: "2000000000009342"
+				item: { count: 1, id: "ae2:matter_ball" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007514"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:matter_cannon"
+			}
+			id: "1000000000007515"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009343"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009344"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009345"
+				item: { count: 1, id: "ae2:matter_cannon" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007475"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:quantum_entangled_singularity"
+			}
+			id: "1000000000007516"
+			rewards: [
+				{
+					count: 4
+					id: "2000000000009346"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009347"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009348"
+				item: { count: 1, id: "ae2:quantum_entangled_singularity" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007472"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_storage_cell_16"
+			}
+			id: "1000000000007517"
+			rewards: [
+				{
+					count: 8
+					id: "2000000000009349"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009350"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "2000000000009351"
+				item: { count: 1, id: "ae2:spatial_storage_cell_16" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007517"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_storage_cell_128"
+			}
+			id: "1000000000007518"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009352"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009353"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			tasks: [{
+				id: "2000000000009354"
+				item: { count: 1, id: "ae2:spatial_storage_cell_128" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1000000000007474"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:spatial_anchor"
+			}
+			id: "1000000000007519"
+			rewards: [
+				{
+					count: 2
+					id: "2000000000009355"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000009356"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [{
+				id: "2000000000009357"
+				item: { count: 1, id: "ae2:spatial_anchor" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 18.0d
+		}
+	]
+}

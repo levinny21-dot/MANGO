@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "pneumaticcraft"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "pneumaticcraft:air_compressor"
+	}
+	id: "3235D3E50EC19803"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "1C794733D43C16B7"
+			tasks: [{
+				consume_items: false
+				id: "3C39608E6648E295"
+				item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7EE2FECC3F8A6A54"
+			tasks: [{
+				consume_items: false
+				id: "10BF3B382631F97B"
+				item: { count: 1, id: "pneumaticcraft:air_compressor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "59AC723DDE250C79"
+			tasks: [
+				{
+					consume_items: false
+					id: "65C033DDC322802D"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "14E11E30FE5FEB0A"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4EBAA82C49979D05"
+			tasks: [{
+				consume_items: false
+				id: "78B72DDEABE3E561"
+				item: { count: 1, id: "pneumaticcraft:plastic" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "70CCE68902E27C41"
+			tasks: [{
+				consume_items: false
+				id: "19CB005C11266EBB"
+				item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4F0CDEBE2DAF134F"
+			tasks: [
+				{
+					consume_items: false
+					id: "2F30E3104AC576F2"
+					item: { count: 1, id: "pneumaticcraft:assembly_controller" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "25E16C004F383C7E"
+					item: { count: 1, id: "pneumaticcraft:assembly_laser" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6AC91428F27B0121"
+					item: { count: 1, id: "pneumaticcraft:assembly_drill" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3317BB2C5CF559F8"
+			tasks: [{
+				consume_items: false
+				id: "2021F36C49EEBB5D"
+				item: { count: 1, id: "pneumaticcraft:drone" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
+}

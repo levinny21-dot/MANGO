@@ -1,0 +1,141 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "Advanced AE2"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "advanced_ae:quantum_processor"
+	}
+	id: "380CB774B1B9FFF4"
+	images: [ ]
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "1E64666385BF0418"
+			rewards: [{
+				id: "24F912745CD3286A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "1C9CFCBC8D2329EC"
+					item: { count: 1, id: "advanced_ae:quantum_alloy" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "67E4C8F137D3203C"
+					item: { count: 1, id: "advanced_ae:quantum_processor" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2D243C0993716BBD"
+			rewards: [{
+				id: "54CD3E570887D75B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "2BEF2EB94589AC3C"
+					item: { count: 1, id: "advanced_ae:quantum_core" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B81CADDC12DFC26"
+					item: { count: 1, id: "advanced_ae:quantum_storage_component" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6EE6712DD8E0BA82"
+			rewards: [{
+				id: "3277CD40E1AAD198"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "7EFC13C243BB6E7D"
+					item: { count: 1, id: "advanced_ae:quantum_crafter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2FF4F7454641577D"
+					item: { count: 1, id: "advanced_ae:quantum_crafter_terminal" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "312C6114E66D19DE"
+			rewards: [{
+				id: "3B19759045AB8B5D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "580CA9F54099837C"
+					item: { count: 1, id: "advanced_ae:adv_pattern_provider" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "63053366AFB07E8E"
+					item: { count: 1, id: "advanced_ae:adv_pattern_encoder" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6D3099C08B9F05E9"
+			optional: true
+			rewards: [{
+				id: "0E13201482A643D4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "1256BDAE190E29D5"
+					item: { count: 1, id: "advanced_ae:wireless_quantum_crafter_terminal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7FA0A91F226A692F"
+					item: { count: 1, id: "advanced_ae:throughput_monitor" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+}

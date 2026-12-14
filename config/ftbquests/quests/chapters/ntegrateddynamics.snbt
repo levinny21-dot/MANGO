@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "integrateddynamics"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "integrateddynamics:variable"
+	}
+	id: "2C3291C07566BEFA"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "1F500DEAD489E28D"
+			tasks: [{
+				consume_items: false
+				id: "74B398496491C127"
+				item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4638D41BC66B8ABF"
+			tasks: [{
+				consume_items: false
+				id: "2A73DD3161AD9165"
+				item: { count: 1, id: "integrateddynamics:cable" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "40484749FEF58B5D"
+			tasks: [{
+				consume_items: false
+				id: "4E9A9D3D68F82EC7"
+				item: { count: 1, id: "integrateddynamics:squeezer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "591C468E87823F43"
+			tasks: [{
+				consume_items: false
+				id: "4321DD994FB27B5B"
+				item: { count: 1, id: "integrateddynamics:drying_basin" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1FE3A4EB590AFB61"
+			tasks: [{
+				consume_items: false
+				id: "610EE5EDF01DDEED"
+				item: { count: 1, id: "integrateddynamics:logic_programmer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4EFEB0D83B791517"
+			tasks: [{
+				consume_items: false
+				id: "301299118A668E3E"
+				item: { count: 1, id: "integrateddynamics:variable" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6135FD7A734FC718"
+			tasks: [{
+				consume_items: false
+				id: "3E1ABC7C789E2222"
+				item: { count: 1, id: "integrateddynamics:energy_battery" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
+}

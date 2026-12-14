@@ -1,0 +1,329 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "Introduçao"
+	group: ""
+	icon: {
+		id: "minecraft:iron_pickaxe"
+	}
+	id: "398185EF3D61DA02"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "3AD6027D1B21A94D"
+			tasks: [{
+				consume_items: false
+				id: "3CE11FEC56F17CB7"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4C41900CEF275705"
+			tasks: [{
+				consume_items: false
+				id: "0604C1C0A0FF0E22"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "081CA44CE50E8EFA"
+			tasks: [{
+				consume_items: false
+				id: "385351254B38207B"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7116361210831A5C"
+			rewards: [
+				{
+					count: 8
+					id: "700EF30D35628FC7"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "150D83E5385A2524"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "393141F3908C676E"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "66F3CF29A96273E7"
+			tasks: [{
+				consume_items: false
+				id: "65BFB1545FE2794E"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7C8F3D70D015385C"
+			tasks: [{
+				consume_items: false
+				id: "0DB6B66D3F3A49B9"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "40975CAC7B14F711"
+			tasks: [{
+				consume_items: false
+				id: "0E2B1CB72B95FE13"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "0CBB957F7E9E0CA7"
+			tasks: [{
+				consume_items: false
+				id: "4BD22751457E00B8"
+				item: { count: 1, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2393F2258C2978D4"
+			tasks: [{
+				consume_items: false
+				id: "571C15E0AA929E0E"
+				item: { count: 1, id: "minecraft:flint_and_steel" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "289B9317E2C0B0B4"
+			tasks: [{
+				consume_items: false
+				id: "5D5BF9EE761885D6"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6D7FCFE89F54936B"
+			tasks: [{
+				consume_items: false
+				id: "5E1DAECEA7C3234B"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "275E0BE6434FE8FD"
+			tasks: [{
+				consume_items: false
+				id: "42CFE3E056E3C6EE"
+				item: { count: 1, id: "minecraft:brewing_stand" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "372686434F9B5D6F"
+			tasks: [{
+				consume_items: false
+				id: "13C8F416D7CF9973"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "77C9FAD83C37134E"
+			tasks: [{
+				consume_items: false
+				id: "5601BEFD98EE2E71"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 39.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2768FC3863CCEB2B"
+			tasks: [{
+				consume_items: false
+				id: "1D8BE3A7FD565295"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "22333D67B9E49530"
+			tasks: [{
+				id: "373B2D7B88CA66F3"
+				structure: "minecraft:stronghold"
+				type: "structure"
+			}]
+			x: 45.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6D31B5B3766EDFF7"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "056CCA54EEF2B189"
+				type: "kill"
+				value: 1L
+			}]
+			x: 48.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "30CF5E088F57E435"
+			tasks: [{
+				consume_items: false
+				id: "61B681EE2FAEE66C"
+				item: { count: 1, id: "minecraft:shulker_shell" }
+				type: "item"
+			}]
+			x: 51.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "201F772AD9CAB370"
+			tasks: [{
+				consume_items: false
+				id: "54DE34CBF98A0BE6"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 54.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "2C9D5432A9D1ACC3"
+			optional: true
+			tasks: [
+				{
+					id: "269E28EC91B75CC7"
+					item: { count: 1, id: "minecraft:wooden_sword" }
+					type: "item"
+				}
+				{
+					id: "08A2B39F44310516"
+					item: { count: 1, id: "minecraft:wooden_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "5CEBB856C0CAE947"
+					item: { count: 1, id: "minecraft:wooden_axe" }
+					type: "item"
+				}
+				{
+					id: "7326563F05183FCD"
+					item: { count: 1, id: "minecraft:wooden_shovel" }
+					type: "item"
+				}
+				{
+					id: "1D85ED42B8A2F604"
+					item: { count: 1, id: "minecraft:wooden_hoe" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: false
+			id: "03E31D74F9064F3C"
+			optional: true
+			tasks: [{
+				id: "190536EBBF45E69C"
+				item: { count: 1, id: "minecraft:netherite_hoe" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: false
+			id: "7A9FA07E4699ED70"
+			optional: true
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "26CD83F1B285FE63"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: false
+			id: "3FE72C612916008F"
+			optional: true
+			tasks: [{
+				advancement: "mango:minhas_maos_doem"
+				criterion: ""
+				id: "316818A472899580"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+	]
+}

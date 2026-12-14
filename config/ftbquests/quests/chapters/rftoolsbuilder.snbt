@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "frftoolsbuilder"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "rftoolsbuilder:builder"
+	}
+	id: "66EFCA21EAC35369"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "000B408FA95D970D"
+			tasks: [{
+				consume_items: false
+				id: "4722F109721336F1"
+				item: { count: 1, id: "rftoolsbuilder:builder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "28727644E7494221"
+			tasks: [{
+				consume_items: false
+				id: "2B27C97D952BBA7B"
+				item: { count: 1, id: "rftoolsbuilder:space_chamber_controller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "48996DBAB1816098"
+			tasks: [{
+				consume_items: false
+				id: "6E5E1CB6E9EC1173"
+				item: { count: 1, id: "rftoolsbuilder:space_chamber_card" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "5C2A1AD576D0576B"
+			tasks: [{
+				consume_items: false
+				id: "48C9D6F661FDB5C2"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "51681FA35EBF2FE7"
+			tasks: [{
+				consume_items: false
+				id: "25BCF981D0D0729F"
+				item: { count: 1, id: "rftoolsbuilder:superharvestingtool" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

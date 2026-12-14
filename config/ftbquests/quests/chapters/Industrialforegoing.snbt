@@ -1,0 +1,63 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "industrialforegoing"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "industrialforegoing:latex_processing_unit"
+	}
+	id: "0E610ED90B4A1199"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "4760470695D2E7C5"
+			tasks: [{
+				consume_items: false
+				id: "1499E5708D5484D9"
+				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "1636B5DB97519AA5"
+			tasks: [{
+				consume_items: false
+				id: "0C992680FD4DB926"
+				item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7811EFC589859C69"
+			tasks: [{
+				consume_items: false
+				id: "3F47DDFE71ACC376"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "58F572437B26D2EC"
+			tasks: [{
+				consume_items: false
+				id: "535CB71096FF6695"
+				item: { count: 1, id: "industrialforegoing:mob_crusher" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}

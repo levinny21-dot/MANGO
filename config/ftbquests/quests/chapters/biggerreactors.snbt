@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "biggerreactors"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "biggerreactors:reactor_terminal"
+	}
+	id: "6D2AE5F1E94A499F"
+	images: [ ]
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "7D646DE1554BB8B1"
+			tasks: [{
+				consume_items: false
+				id: "413ADAE3569F1FD8"
+				item: { count: 1, id: "biggerreactors:uranium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "758A6BDA05013A6F"
+			tasks: [
+				{
+					consume_items: false
+					id: "2C30385C68AE4591"
+					item: { count: 1, id: "biggerreactors:reactor_casing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "13A34DDDF3BC3E58"
+					item: { count: 1, id: "biggerreactors:reactor_glass" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7C6A161955514D69"
+			tasks: [
+				{
+					consume_items: false
+					id: "0D3681CAD19A45D2"
+					item: { count: 1, id: "biggerreactors:reactor_fuel_rod" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "670BE300EB403C8F"
+					item: { count: 1, id: "biggerreactors:reactor_control_rod" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "625C00A301677730"
+			tasks: [
+				{
+					consume_items: false
+					id: "0195CBC4268DE504"
+					item: { count: 1, id: "biggerreactors:reactor_power_tap" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2BD35D6C9EBF8998"
+					item: { count: 1, id: "biggerreactors:reactor_access_port" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "72A1D6BBCCAE9767"
+			tasks: [
+				{
+					consume_items: false
+					id: "1637BAB89FC10EAD"
+					item: { count: 1, id: "biggerreactors:cyanite_reprocessor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "14EAA04C57E36130"
+					item: { count: 1, id: "biggerreactors:cyanite_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "5577E212A597B914"
+			tasks: [
+				{
+					consume_items: false
+					id: "5BCC6EFBC0FC2DD3"
+					item: { count: 1, id: "biggerreactors:turbine_casing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4F2B05EC7E43DA95"
+					item: { count: 1, id: "biggerreactors:turbine_rotor_bearing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "46C1EF778D0A16CD"
+					item: { count: 1, id: "biggerreactors:turbine_rotor_shaft" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1146DF6A0C2226B5"
+					item: { count: 1, id: "biggerreactors:turbine_rotor_blade" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7A764303E158E163"
+			tasks: [
+				{
+					consume_items: false
+					id: "15B147B48311BCA9"
+					item: { count: 1, id: "biggerreactors:heat_exchanger_casing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6BD5CE18B8158DC6"
+					item: { count: 1, id: "biggerreactors:heat_exchanger_evaporator_channel" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2CB94CB9DF37C06A"
+					item: { count: 1, id: "biggerreactors:heat_exchanger_condenser_channel" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "rftoolsutility"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "rftoolsutility:crafter1"
+	}
+	id: "009A9C3805E1970C"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "5B35EA3CB5DB1218"
+			tasks: [{
+				consume_items: false
+				id: "761A37950E9ABD2C"
+				item: { count: 1, id: "rftoolsutility:crafter1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "3F1D0EC53809B442"
+			tasks: [{
+				consume_items: false
+				id: "111C85BEA672418B"
+				item: { count: 1, id: "rftoolsutility:matter_transmitter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4D53DB6D0FD96007"
+			tasks: [{
+				consume_items: false
+				id: "25B11CF5C6B13E12"
+				item: { count: 1, id: "rftoolsutility:matter_receiver" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "250C5E60EC25A3B1"
+			tasks: [{
+				consume_items: false
+				id: "46BF0997B1731DD0"
+				item: { count: 1, id: "rftoolsutility:dialing_device" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "4FBED2D00C3310CC"
+			tasks: [{
+				consume_items: false
+				id: "2BDC9614C4E8AB0F"
+				item: { count: 1, id: "rftoolsutility:spawner" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

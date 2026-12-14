@@ -1,0 +1,51 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "draconic evolution"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "draconicevolution:chaos_shard"
+	}
+	id: "326BFDACB576F6DB"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		can_repeat: false
+		id: "4F1C1A474937CCA6"
+		optional: true
+		rewards: [
+			{
+				count: 32
+				id: "1B5C796558158E2F"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}
+			{
+				count: 16
+				id: "728A839ADFDB2404"
+				item: {
+					count: 1
+					id: "minecraft:netherite_ingot"
+				}
+				type: "item"
+			}
+			{
+				id: "139FCD61BBCF4550"
+				type: "xp"
+				xp: 200
+			}
+		]
+		tasks: [{
+			entity: "draconicevolution:draconic_guardian"
+			id: "125047960D44A846"
+			type: "kill"
+			value: 1L
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

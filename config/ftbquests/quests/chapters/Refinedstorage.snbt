@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "refinedstorage"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "refinedstorage:controller"
+	}
+	id: "1191BBD0D6594AB2"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "76CE0BA8DABD84F7"
+			tasks: [{
+				consume_items: false
+				id: "2614640507E447E6"
+				item: { count: 1, id: "refinedstorage:controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "53C52FEBCC2190BF"
+			tasks: [{
+				consume_items: false
+				id: "7E7B032C46BAECA5"
+				item: { count: 1, id: "refinedstorage:disk_drive" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7D4C343172EB3759"
+			tasks: [{
+				consume_items: false
+				id: "1D624B67371CCD3F"
+				item: { count: 1, id: "refinedstorage:grid" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "45F7BBF820997099"
+			tasks: [{
+				consume_items: false
+				id: "497A7F3E0D60C9F7"
+				item: { count: 1, id: "refinedstorage:importer" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "521DA8A8FABE2C6E"
+			tasks: [{
+				consume_items: false
+				id: "55AE5A9C65A500E4"
+				item: { count: 1, id: "refinedstorage:autocrafter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

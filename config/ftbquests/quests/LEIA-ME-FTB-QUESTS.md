@@ -41,7 +41,7 @@ Capítulos atualmente reconstruídos:
 - Sophisticated Storage
 - Storage Drawers
 - Integrated Tunnels
-- Mango Star (projeto final; exige os cinco componentes e a conclusão das 140 quests dos 27 capítulos de mods)
+- Mango Star (projeto final; exige os cinco componentes e a conclusão das 140 quests dos 27 capítulos de mods por enquanto !!!)
 
 ## Conquistas e segredos
 - **A Idade da Pedra**: picareta de pedra; recompensa de 8 pães e 6 pontos de XP.

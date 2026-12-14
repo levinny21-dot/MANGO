@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "electrodynamics"
+	group: "71E988C2D8F7E2AC"
+	icon: {
+		id: "electrodynamics:chemicalreactor"
+	}
+	id: "2A99823DB66CFDBD"
+	images: [ ]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			id: "4A89B2612A4219E4"
+			tasks: [{
+				consume_items: false
+				id: "6EFCB2EB185CD799"
+				item: { count: 1, id: "electrodynamics:coalcoke" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "02295585FEA246B6"
+			tasks: [{
+				consume_items: false
+				id: "1C2FD334405F07D3"
+				item: { count: 1, id: "electrodynamics:compressor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "6FBCD5DC7F352657"
+			tasks: [{
+				consume_items: false
+				id: "158A07593F4506C2"
+				item: { count: 1, id: "electrodynamics:battery" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "787666852DDC9095"
+			tasks: [{
+				consume_items: false
+				id: "6E1B877AEDB22C30"
+				item: { count: 1, id: "electrodynamics:multimeter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "7271C17E0C2FD8DA"
+			tasks: [{
+				consume_items: false
+				id: "46F4A8BA8F36034C"
+				item: { count: 1, id: "electrodynamics:chemicalreactor" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "73FA70621A8448C7"
+			tasks: [{
+				consume_items: false
+				id: "2056B5671088704C"
+				item: { count: 1, id: "electrodynamics:electricdrill" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			id: "5ADCFA4EC48C34B3"
+			tasks: [{
+				consume_items: false
+				id: "5AD1726EF15EF1DB"
+				item: { count: 1, id: "electrodynamics:jetpack" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+	]
+}
